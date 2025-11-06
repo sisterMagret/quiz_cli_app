@@ -1,0 +1,7002 @@
+[
+  {
+    "id": "eea1f244-d7e5-4170-923f-e67b911bce90",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "Who wrote '1984'?",
+    "options": [
+      "George Orwell",
+      "Aldous Huxley",
+      "Ray Bradbury",
+      "H.G. Wells"
+    ],
+    "correct_answer": "George Orwell",
+    "explanation": "Orwell published it in 1949."
+  },
+  {
+    "id": "310807d8-b67b-4168-8321-a45810136a0c",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What are baby cats called?",
+    "options": [
+      "Kittens",
+      "Puppies",
+      "Cubs",
+      "Chicks"
+    ],
+    "correct_answer": "Kittens",
+    "explanation": "Baby cats are called kittens."
+  },
+  {
+    "id": "72b4f804-3ec2-4eba-869c-b4ad2e41596d",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the half-life of Carbon-14?",
+    "options": [
+      "5,730 years",
+      "4,730 years",
+      "6,730 years",
+      "3,730 years"
+    ],
+    "correct_answer": "5,730 years",
+    "explanation": "Used in radiocarbon dating."
+  },
+  {
+    "id": "1d06ad32-49bf-49da-993c-9ec0a33e0a5f",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What year did World War II end?",
+    "options": [
+      "1940",
+      "1942",
+      "1945",
+      "1948"
+    ],
+    "correct_answer": "1945",
+    "explanation": "World War II ended in 1945."
+  },
+  {
+    "id": "68198e23-361a-46fe-be09-0bfaff94004a",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the shape of a stop sign?",
+    "options": [
+      "Octagon",
+      "Square",
+      "Circle",
+      "Triangle"
+    ],
+    "correct_answer": "Octagon",
+    "explanation": "Stop signs have 8 sides."
+  },
+  {
+    "id": "13e6a046-1b2a-4c2d-8225-84f2d4ba6498",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Who invented the light bulb?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Benjamin Franklin"
+    ],
+    "correct_answer": "Thomas Edison",
+    "explanation": "Edison patented it in 1879."
+  },
+  {
+    "id": "81c7a2bd-890c-4450-969b-0c9f8a9640eb",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the smallest known prime number that is over 1000 digits long?",
+    "options": [
+      "M2203",
+      "M1279",
+      "M521",
+      "M607"
+    ],
+    "correct_answer": "M2203",
+    "explanation": "Mersenne prime discovered in 1952."
+  },
+  {
+    "id": "b8d1ed7f-af2f-443d-8661-b5eb30e91226",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the most common blood type?",
+    "options": [
+      "O+",
+      "A+",
+      "B+",
+      "AB+"
+    ],
+    "correct_answer": "O+",
+    "explanation": "About 38% of people have O+ blood."
+  },
+  {
+    "id": "b7a503c6-c369-4403-b01c-3a804a1891ad",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is a baby dog called?",
+    "options": [
+      "Puppy",
+      "Kitten",
+      "Cub",
+      "Calf"
+    ],
+    "correct_answer": "Puppy",
+    "explanation": "A baby dog is called a puppy."
+  },
+  {
+    "id": "c907373f-ae16-4ac9-922b-74e129ce9e41",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which element has the highest melting point?",
+    "options": [
+      "Tungsten",
+      "Carbon",
+      "Titanium",
+      "Platinum"
+    ],
+    "correct_answer": "Tungsten",
+    "explanation": "Melts at 3,422°C (6,192°F)."
+  },
+  {
+    "id": "d69a438e-b965-4b78-ae58-6e2b2f0dd8df",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What color is a stop light when it's time to stop?",
+    "options": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "correct_answer": "Red",
+    "explanation": "Red means stop in traffic signals."
+  },
+  {
+    "id": "04e146bc-a3ca-492d-b8f8-2e30136243c2",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the capital of South Korea?",
+    "options": [
+      "Seoul",
+      "Busan",
+      "Incheon",
+      "Daegu"
+    ],
+    "correct_answer": "Seoul",
+    "explanation": "Seoul is the capital and largest city."
+  },
+  {
+    "id": "3275ac94-3cad-404e-8821-87403804c2f7",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which particle travels at exactly the speed of light?",
+    "options": [
+      "Photon",
+      "Neutrino",
+      "Electron",
+      "Tachyon"
+    ],
+    "correct_answer": "Photon",
+    "explanation": "Always moves at c."
+  },
+  {
+    "id": "5262e8df-39df-44a3-8bca-bd2e3805be37",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the hardest natural substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Steel"
+    ],
+    "correct_answer": "Diamond",
+    "explanation": "Diamond is the hardest natural material."
+  },
+  {
+    "id": "6c882676-165e-4f4b-9c6a-5d1b4b3ce5bc",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the rarest naturally occurring element on Earth?",
+    "options": [
+      "Astatine",
+      "Francium",
+      "Plutonium",
+      "Uranium"
+    ],
+    "correct_answer": "Astatine",
+    "explanation": "Only 28.3 grams exist in Earth's crust."
+  },
+  {
+    "id": "9ac3c288-cb51-4d21-963e-802c2947651f",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the closest planet to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correct_answer": "Mercury",
+    "explanation": "Mercury is the first planet from the Sun."
+  },
+  {
+    "id": "741d3808-5088-4b20-8045-082b1194544b",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "Which planet has the most moons?",
+    "options": [
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "correct_answer": "Jupiter",
+    "explanation": "Jupiter has 79 confirmed moons."
+  },
+  {
+    "id": "29300f87-eef5-4969-b6ac-5659100770d1",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the largest organ inside the human body?",
+    "options": [
+      "Liver",
+      "Brain",
+      "Heart",
+      "Lungs"
+    ],
+    "correct_answer": "Liver",
+    "explanation": "The liver is the largest internal organ."
+  },
+  {
+    "id": "e2222b71-23e2-43c4-833c-ae1e55e714fb",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What type of animal is a penguin?",
+    "options": [
+      "Bird",
+      "Fish",
+      "Mammal",
+      "Reptile"
+    ],
+    "correct_answer": "Bird",
+    "explanation": "Penguins are flightless birds."
+  },
+  {
+    "id": "33f28fa5-fc55-40db-9919-354181d25471",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What type of animal is a penguin?",
+    "options": [
+      "Bird",
+      "Fish",
+      "Mammal",
+      "Reptile"
+    ],
+    "correct_answer": "Bird",
+    "explanation": "Penguins are flightless birds."
+  },
+  {
+    "id": "d02bd53d-8c54-4777-876e-ce04616ee945",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "Which season is the coldest?",
+    "options": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "correct_answer": "Winter",
+    "explanation": "Winter is typically the coldest season."
+  },
+  {
+    "id": "2b5b61a1-b046-4353-8f68-b168032048c1",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the most common blood type?",
+    "options": [
+      "O+",
+      "A+",
+      "B+",
+      "AB+"
+    ],
+    "correct_answer": "O+",
+    "explanation": "About 38% of people have O+ blood."
+  },
+  {
+    "id": "9d77bf32-7d89-4401-90f6-e53eb311e8dd",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the most common blood type?",
+    "options": [
+      "O+",
+      "A+",
+      "B+",
+      "AB+"
+    ],
+    "correct_answer": "O+",
+    "explanation": "About 38% of people have O+ blood."
+  },
+  {
+    "id": "36a3f75a-2013-4fdd-a01f-150768e69d25",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "What is the largest desert in the world?",
+    "options": [
+      "Antarctica",
+      "Sahara",
+      "Arabian",
+      "Gobi"
+    ],
+    "correct_answer": "Antarctica",
+    "explanation": "Antarctica is technically the world's largest desert."
+  },
+  {
+    "id": "eb6013b2-baf2-4042-b2f8-98628ff60e24",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What color do you get when you mix red and blue?",
+    "options": [
+      "Purple",
+      "Green",
+      "Orange",
+      "Brown"
+    ],
+    "correct_answer": "Purple",
+    "explanation": "Red and blue make purple."
+  },
+  {
+    "id": "8379695f-6f82-41e5-a303-bb86ace6a237",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "f4d99794-d457-4192-96c6-ef3c31dddae3",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "Which is the fastest land animal?",
+    "options": [
+      "Cheetah",
+      "Lion",
+      "Gazelle",
+      "Leopard"
+    ],
+    "correct_answer": "Cheetah",
+    "explanation": "Cheetahs can run up to 70 mph."
+  },
+  {
+    "id": "b6a8ec67-8fbf-4392-bb1d-fde531f2c1b7",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "What is the longest known protein in the human body?",
+    "options": [
+      "Titin",
+      "Dystrophin",
+      "Nebulin",
+      "Obscurin"
+    ],
+    "correct_answer": "Titin",
+    "explanation": "Contains 33,000 amino acids."
+  },
+  {
+    "id": "b09f58cc-d850-42e0-afc7-1fd395901c24",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "Who discovered the neutron?",
+    "options": [
+      "James Chadwick",
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "Marie Curie"
+    ],
+    "correct_answer": "James Chadwick",
+    "explanation": "Discovered in 1932."
+  },
+  {
+    "id": "5b9e9b12-01e2-40d1-92dc-a3d2b11bc63d",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "Which country invented gunpowder?",
+    "options": [
+      "China",
+      "Japan",
+      "Korea",
+      "Mongolia"
+    ],
+    "correct_answer": "China",
+    "explanation": "It was invented in 9th century China."
+  },
+  {
+    "id": "6e5a26c4-fb0b-487a-9483-b6b2ed1565a7",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which direction does the Sun rise?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "correct_answer": "East",
+    "explanation": "The Sun rises in the east and sets in the west."
+  },
+  {
+    "id": "58f8e225-68d0-4cf1-addf-7499398174e5",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What year did the Berlin Wall fall?",
+    "options": [
+      "1989",
+      "1991",
+      "1987",
+      "1985"
+    ],
+    "correct_answer": "1989",
+    "explanation": "The Berlin Wall fell on November 9, 1989."
+  },
+  {
+    "id": "3e99be60-b5fc-473f-a1f3-955d41831888",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What is the capital of Australia?",
+    "options": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "correct_answer": "Canberra",
+    "explanation": "Canberra is Australia's capital city."
+  },
+  {
+    "id": "073b43fa-605c-4f2d-8ac4-7cad5883cd24",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the second most abundant element in the universe?",
+    "options": [
+      "Helium",
+      "Oxygen",
+      "Carbon",
+      "Nitrogen"
+    ],
+    "correct_answer": "Helium",
+    "explanation": "After hydrogen, helium is most abundant."
+  },
+  {
+    "id": "ec8551fe-9eb6-456b-b980-ea0b127282bf",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What type of animal is a penguin?",
+    "options": [
+      "Bird",
+      "Fish",
+      "Mammal",
+      "Reptile"
+    ],
+    "correct_answer": "Bird",
+    "explanation": "Penguins are flightless birds."
+  },
+  {
+    "id": "9a5140f0-5fa7-4dba-9b18-8f3147e75590",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which fruit is associated with keeping the doctor away?",
+    "options": [
+      "Apple",
+      "Orange",
+      "Banana",
+      "Pear"
+    ],
+    "correct_answer": "Apple",
+    "explanation": "The saying goes 'an apple a day keeps the doctor away'."
+  },
+  {
+    "id": "97ebcbe8-ee4a-4914-a454-bdd4930af62a",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "Who discovered electricity?",
+    "options": [
+      "Benjamin Franklin",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Michael Faraday"
+    ],
+    "correct_answer": "Benjamin Franklin",
+    "explanation": "Famous kite experiment in 1752."
+  },
+  {
+    "id": "0ab919e2-f557-49a8-8306-1ed203136476",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the hardest natural substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Steel"
+    ],
+    "correct_answer": "Diamond",
+    "explanation": "Diamond is the hardest natural material."
+  },
+  {
+    "id": "88437470-6392-4b1a-b6c2-c78abccfa972",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Who developed the theory of evolution?",
+    "options": [
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Louis Pasteur",
+      "Alexander Fleming"
+    ],
+    "correct_answer": "Charles Darwin",
+    "explanation": "Published 'Origin of Species' in 1859."
+  },
+  {
+    "id": "7caafd61-6713-4f7c-9904-cc461889703a",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the largest known bacterium?",
+    "options": [
+      "Thiomargarita magnifica",
+      "E. coli",
+      "B. subtilis",
+      "C. crescentus"
+    ],
+    "correct_answer": "Thiomargarita magnifica",
+    "explanation": "Visible to naked eye."
+  },
+  {
+    "id": "8416cedf-159c-46d8-a9a8-e488856d8ecf",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which element was the last naturally occurring one to be discovered?",
+    "options": [
+      "Francium",
+      "Uranium",
+      "Plutonium",
+      "Radium"
+    ],
+    "correct_answer": "Francium",
+    "explanation": "Discovered by Marguerite Perey in 1939."
+  },
+  {
+    "id": "836fcf79-ffd1-4066-8726-bc35316ff711",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the largest volcano in the solar system?",
+    "options": [
+      "Olympus Mons",
+      "Mauna Loa",
+      "Mount Everest",
+      "Kilimanjaro"
+    ],
+    "correct_answer": "Olympus Mons",
+    "explanation": "Located on Mars."
+  },
+  {
+    "id": "fd73589f-7c7a-4c96-91a2-5f17b6616d05",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What is the capital of Iceland?",
+    "options": [
+      "Reykjavik",
+      "Helsinki",
+      "Oslo",
+      "Copenhagen"
+    ],
+    "correct_answer": "Reykjavik",
+    "explanation": "Reykjavik is the capital and largest city of Iceland."
+  },
+  {
+    "id": "efe88787-0081-48eb-b7b4-6a91dd71e7b0",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "Which civilization first used the concept of zero in mathematics?",
+    "options": [
+      "Babylonians",
+      "Greeks",
+      "Romans",
+      "Egyptians"
+    ],
+    "correct_answer": "Babylonians",
+    "explanation": "Used as a placeholder in 300 BC."
+  },
+  {
+    "id": "f6066b74-e012-425c-88a3-eb4bfeaaaa77",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which civilization first used steel?",
+    "options": [
+      "Hittites",
+      "Chinese",
+      "Indians",
+      "Persians"
+    ],
+    "correct_answer": "Hittites",
+    "explanation": "Around 1400 BCE."
+  },
+  {
+    "id": "cd15abf8-6cb2-4705-9b75-cedb85592e01",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What is the most precisely measured physical constant?",
+    "options": [
+      "Rydberg Constant",
+      "Fine Structure",
+      "Planck's Constant",
+      "Speed of Light"
+    ],
+    "correct_answer": "Rydberg Constant",
+    "explanation": "Known to 12 decimal places."
+  },
+  {
+    "id": "689f5d2d-38e0-4a1a-9859-6e572ed0e2b9",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "Who developed quantum mechanics?",
+    "options": [
+      "Heisenberg",
+      "Einstein",
+      "Bohr",
+      "Schrödinger"
+    ],
+    "correct_answer": "Heisenberg",
+    "explanation": "Matrix mechanics in 1925."
+  },
+  {
+    "id": "a3e4e805-3ea8-4a94-80bc-c33c672f6269",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What color is grass?",
+    "options": [
+      "Green",
+      "Blue",
+      "Red",
+      "Yellow"
+    ],
+    "correct_answer": "Green",
+    "explanation": "Grass is typically green due to chlorophyll."
+  },
+  {
+    "id": "a4fa25bd-c83f-4cad-97fe-d1f550bed3bd",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What do bees collect from flowers?",
+    "options": [
+      "Nectar",
+      "Water",
+      "Seeds",
+      "Leaves"
+    ],
+    "correct_answer": "Nectar",
+    "explanation": "Bees collect nectar to make honey."
+  },
+  {
+    "id": "b68468fb-2f07-4fdd-8d84-b9a16022c55c",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What is the capital of Australia?",
+    "options": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "correct_answer": "Canberra",
+    "explanation": "Canberra is Australia's capital city."
+  },
+  {
+    "id": "d041c701-634e-4909-ab0b-1a6d00b13dd7",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the capital of Japan?",
+    "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "correct_answer": "Tokyo",
+    "explanation": "Tokyo is the capital and largest city of Japan."
+  },
+  {
+    "id": "8fc3e4e5-ada9-4ec1-915e-99caab189c57",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which country gifted the Statue of Liberty to the US?",
+    "options": [
+      "France",
+      "England",
+      "Italy",
+      "Spain"
+    ],
+    "correct_answer": "France",
+    "explanation": "It was a gift in 1886."
+  },
+  {
+    "id": "7d7613ef-584d-4cd5-8ade-7d9d25e6874c",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the most abundant isotope in the universe?",
+    "options": [
+      "Hydrogen-1",
+      "Helium-4",
+      "Carbon-12",
+      "Oxygen-16"
+    ],
+    "correct_answer": "Hydrogen-1",
+    "explanation": "Makes up 75% of visible matter."
+  },
+  {
+    "id": "f3938aec-1df4-427d-8d73-96f10e2d0b9c",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "Who wrote 'Romeo and Juliet'?",
+    "options": [
+      "Shakespeare",
+      "Charles Dickens",
+      "Hemingway",
+      "Jane Austen"
+    ],
+    "correct_answer": "Shakespeare",
+    "explanation": "It was written by William Shakespeare."
+  },
+  {
+    "id": "de87831f-c757-42d3-a735-4dc856ddc755",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "Who wrote '1984'?",
+    "options": [
+      "George Orwell",
+      "Aldous Huxley",
+      "Ray Bradbury",
+      "H.G. Wells"
+    ],
+    "correct_answer": "George Orwell",
+    "explanation": "Orwell published it in 1949."
+  },
+  {
+    "id": "802c36fd-205e-40d2-bbc5-239e345272ee",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What is the most complicated known organ in the universe?",
+    "options": [
+      "Human Brain",
+      "Dolphin Brain",
+      "Quantum Computer",
+      "Supercomputer"
+    ],
+    "correct_answer": "Human Brain",
+    "explanation": "Contains 86 billion neurons."
+  },
+  {
+    "id": "6c61d003-d3af-4375-991d-9a3cba9ddeb1",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Which country gifted the Statue of Liberty to the US?",
+    "options": [
+      "France",
+      "England",
+      "Italy",
+      "Spain"
+    ],
+    "correct_answer": "France",
+    "explanation": "It was a gift in 1886."
+  },
+  {
+    "id": "4a2b89c0-cd35-4f1c-ad1a-dcdf895a52d3",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What type of animal is a penguin?",
+    "options": [
+      "Bird",
+      "Fish",
+      "Mammal",
+      "Reptile"
+    ],
+    "correct_answer": "Bird",
+    "explanation": "Penguins are flightless birds."
+  },
+  {
+    "id": "5c0cad49-8748-4fca-bf44-b8009e916641",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the most spoken language in the world?",
+    "options": [
+      "Mandarin",
+      "English",
+      "Spanish",
+      "Hindi"
+    ],
+    "correct_answer": "Mandarin",
+    "explanation": "Mandarin has the most native speakers."
+  },
+  {
+    "id": "87b7fce1-68fd-4027-a37c-0fb3da8ad305",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Which element has the symbol 'Fe'?",
+    "options": [
+      "Iron",
+      "Silver",
+      "Gold",
+      "Copper"
+    ],
+    "correct_answer": "Iron",
+    "explanation": "Fe comes from the Latin word Ferrum."
+  },
+  {
+    "id": "3364f5c0-8da8-497d-9982-d49853a67c26",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the largest continent?",
+    "options": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "America"
+    ],
+    "correct_answer": "Asia",
+    "explanation": "Asia is Earth's largest continent."
+  },
+  {
+    "id": "f23137e6-dcda-463a-a5db-5465cb4b5d07",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "What is the strongest known magnetic field in the universe?",
+    "options": [
+      "Magnetar",
+      "Pulsar",
+      "Black Hole",
+      "Neutron Star"
+    ],
+    "correct_answer": "Magnetar",
+    "explanation": "Fields up to 10^15 Gauss."
+  },
+  {
+    "id": "669110b2-912d-4058-a4b2-94767835a342",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which mountain range is the longest in the world?",
+    "options": [
+      "Andes",
+      "Himalayas",
+      "Rockies",
+      "Alps"
+    ],
+    "correct_answer": "Andes",
+    "explanation": "The Andes are about 7,000 km long."
+  },
+  {
+    "id": "d476910d-54ad-4e61-a710-feff1d628d21",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which direction does the Sun rise?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "correct_answer": "East",
+    "explanation": "The Sun rises in the east and sets in the west."
+  },
+  {
+    "id": "60f98c4e-320e-4428-8398-dd5c0bdf95ca",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What is the capital of Japan?",
+    "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "correct_answer": "Tokyo",
+    "explanation": "Tokyo is the capital and largest city of Japan."
+  },
+  {
+    "id": "42c09f30-18b9-46e1-aebf-5419b7312da3",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which sense do you use to smell things?",
+    "options": [
+      "Nose",
+      "Eyes",
+      "Ears",
+      "Tongue"
+    ],
+    "correct_answer": "Nose",
+    "explanation": "The nose is used for smelling."
+  },
+  {
+    "id": "3f1c059f-2819-456e-a8e1-ace897c140c3",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "Who painted 'The Last Supper'?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Botticelli"
+    ],
+    "correct_answer": "Leonardo da Vinci",
+    "explanation": "Completed around 1498."
+  },
+  {
+    "id": "7ec49679-fcaa-4084-a799-06d26609e7cd",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Who discovered penicillin?",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Joseph Lister"
+    ],
+    "correct_answer": "Alexander Fleming",
+    "explanation": "Fleming discovered it in 1928."
+  },
+  {
+    "id": "4d136a45-0b09-4d2a-8975-f0f6d433dbd4",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the most complicated known organ in the universe?",
+    "options": [
+      "Human Brain",
+      "Dolphin Brain",
+      "Quantum Computer",
+      "Supercomputer"
+    ],
+    "correct_answer": "Human Brain",
+    "explanation": "Contains 86 billion neurons."
+  },
+  {
+    "id": "ea9ce59a-b502-460b-bc05-b91f32fa2986",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "Which season comes after winter?",
+    "options": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Autumn"
+    ],
+    "correct_answer": "Spring",
+    "explanation": "Spring follows winter in the seasonal cycle."
+  },
+  {
+    "id": "9babf872-5625-4976-8644-5c534a0bcf7a",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the speed of light?",
+    "options": [
+      "300,000 km/s",
+      "200,000 km/s",
+      "400,000 km/s",
+      "500,000 km/s"
+    ],
+    "correct_answer": "300,000 km/s",
+    "explanation": "Light travels at 300,000 kilometers per second."
+  },
+  {
+    "id": "94ccc8ba-69b7-49a1-a8a7-ae49ec452c64",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which molecule is responsible for protein synthesis?",
+    "options": [
+      "Ribosome",
+      "DNA",
+      "tRNA",
+      "mRNA"
+    ],
+    "correct_answer": "Ribosome",
+    "explanation": "Translates mRNA to proteins."
+  },
+  {
+    "id": "75bdcf8e-1091-4374-8c8d-9d6e2590c6f4",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the hardest working muscle in the body?",
+    "options": [
+      "Heart",
+      "Jaw",
+      "Leg",
+      "Arm"
+    ],
+    "correct_answer": "Heart",
+    "explanation": "The heart beats about 100,000 times daily."
+  },
+  {
+    "id": "43af82b5-efd8-4460-92b2-fc69f44fd04a",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "What year did the Berlin Wall fall?",
+    "options": [
+      "1989",
+      "1991",
+      "1987",
+      "1985"
+    ],
+    "correct_answer": "1989",
+    "explanation": "The Berlin Wall fell on November 9, 1989."
+  },
+  {
+    "id": "7e2ef778-4d74-4ec7-a2f0-b7686eeb608c",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which ancient city is considered the oldest continuously inhabited one?",
+    "options": [
+      "Damascus",
+      "Jericho",
+      "Athens",
+      "Jerusalem"
+    ],
+    "correct_answer": "Damascus",
+    "explanation": "Inhabited since 11,000 BCE."
+  },
+  {
+    "id": "7362bfd2-06fb-4f16-8d56-e96a312153cc",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What is the capital of Canada?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "correct_answer": "Ottawa",
+    "explanation": "Ottawa is the capital of Canada."
+  },
+  {
+    "id": "17375dd3-8edc-4694-bded-2b6a9815c239",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "How many legs does a spider have?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct_answer": "8",
+    "explanation": "Spiders are arachnids with 8 legs."
+  },
+  {
+    "id": "dd21e286-46d4-4693-b414-7de0a4e5c86d",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "Which animal is known as the king of the jungle?",
+    "options": [
+      "Lion",
+      "Tiger",
+      "Elephant",
+      "Giraffe"
+    ],
+    "correct_answer": "Lion",
+    "explanation": "Lions are often called kings of the jungle."
+  },
+  {
+    "id": "99452788-642d-4e57-aa11-b38229ccae37",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What do fish use to breathe?",
+    "options": [
+      "Gills",
+      "Lungs",
+      "Nose",
+      "Mouth"
+    ],
+    "correct_answer": "Gills",
+    "explanation": "Fish breathe using gills."
+  },
+  {
+    "id": "f0263848-59d5-4e0f-b408-ae30e692c8ed",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the second most abundant element in the universe?",
+    "options": [
+      "Helium",
+      "Oxygen",
+      "Carbon",
+      "Nitrogen"
+    ],
+    "correct_answer": "Helium",
+    "explanation": "After hydrogen, helium is most abundant."
+  },
+  {
+    "id": "de826fe4-5bde-4547-bf61-e6833116f224",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "How many primary colors are there?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "3",
+    "explanation": "There are three primary colors."
+  },
+  {
+    "id": "1034b0ea-6149-45c4-aa12-b3afa9ed700e",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Who invented the telephone?",
+    "options": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Isaac Newton"
+    ],
+    "correct_answer": "Alexander Graham Bell",
+    "explanation": "Bell invented the telephone in 1876."
+  },
+  {
+    "id": "5007231e-eebd-4954-8350-097ae85b3fab",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the largest known impact crater on Earth?",
+    "options": [
+      "Vredefort",
+      "Chicxulub",
+      "Sudbury",
+      "Manicouagan"
+    ],
+    "correct_answer": "Vredefort",
+    "explanation": "300 km wide in South Africa."
+  },
+  {
+    "id": "7996ec29-57af-4f25-8ede-a2c850ec0176",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Who first described the uncertainty principle?",
+    "options": [
+      "Heisenberg",
+      "Bohr",
+      "Schrödinger",
+      "Planck"
+    ],
+    "correct_answer": "Heisenberg",
+    "explanation": "Published in 1927."
+  },
+  {
+    "id": "832a7e73-8be3-4792-b68f-b4a2d08c6971",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What do bees collect from flowers?",
+    "options": [
+      "Nectar",
+      "Water",
+      "Seeds",
+      "Leaves"
+    ],
+    "correct_answer": "Nectar",
+    "explanation": "Bees collect nectar to make honey."
+  },
+  {
+    "id": "916cc079-ebee-431d-9037-28ad297a6dee",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What is the capital of South Korea?",
+    "options": [
+      "Seoul",
+      "Busan",
+      "Incheon",
+      "Daegu"
+    ],
+    "correct_answer": "Seoul",
+    "explanation": "Seoul is the capital and largest city."
+  },
+  {
+    "id": "de3087a0-2e84-4dfd-a5d6-0e812c94ec0c",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the most precisely measured physical constant?",
+    "options": [
+      "Rydberg Constant",
+      "Fine Structure",
+      "Planck's Constant",
+      "Speed of Light"
+    ],
+    "correct_answer": "Rydberg Constant",
+    "explanation": "Known to 12 decimal places."
+  },
+  {
+    "id": "0008ad98-caa3-4def-95de-67a692f3dc7c",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What is the largest known molecule?",
+    "options": [
+      "Chromosome 1",
+      "PG5",
+      "Titin",
+      "DNA"
+    ],
+    "correct_answer": "Chromosome 1",
+    "explanation": "Contains 249 million base pairs."
+  },
+  {
+    "id": "dfcf9619-74d4-4246-806b-4250f5846529",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which planet is Earth's nearest neighbor?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus is the closest planet to Earth."
+  },
+  {
+    "id": "f877e07c-416a-4462-80ab-2f2abb265734",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the longest river in the world?",
+    "options": [
+      "Nile",
+      "Amazon",
+      "Mississippi",
+      "Yangtze"
+    ],
+    "correct_answer": "Nile",
+    "explanation": "The Nile River is 6,650 km long."
+  },
+  {
+    "id": "cf9fe267-0d84-439a-b7ac-a78b0666c29d",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "Which month comes after December?",
+    "options": [
+      "January",
+      "February",
+      "March",
+      "April"
+    ],
+    "correct_answer": "January",
+    "explanation": "January is the first month of the year."
+  },
+  {
+    "id": "54dd8bd7-ea5c-4380-8882-0ca1ca9d8fec",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which particle carries the strong nuclear force?",
+    "options": [
+      "Gluon",
+      "Photon",
+      "W Boson",
+      "Z Boson"
+    ],
+    "correct_answer": "Gluon",
+    "explanation": "Binds quarks together."
+  },
+  {
+    "id": "26d8f231-60af-47c6-bb18-0eb8921f70a6",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the smallest bone in the human body?",
+    "options": [
+      "Stapes",
+      "Femur",
+      "Radius",
+      "Tibia"
+    ],
+    "correct_answer": "Stapes",
+    "explanation": "The stapes is in the middle ear."
+  },
+  {
+    "id": "581b5d04-c9c8-4bc2-9d34-d2e8125b6b2f",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the capital of South Korea?",
+    "options": [
+      "Seoul",
+      "Busan",
+      "Incheon",
+      "Daegu"
+    ],
+    "correct_answer": "Seoul",
+    "explanation": "Seoul is the capital and largest city."
+  },
+  {
+    "id": "b6a4f720-c2eb-4b1e-b344-81c6b81664b7",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "Which planet rotates clockwise?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus rotates opposite to most planets."
+  },
+  {
+    "id": "4c32a953-eccf-478d-a096-ad5284919103",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "Which season is the coldest?",
+    "options": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "correct_answer": "Winter",
+    "explanation": "Winter is typically the coldest season."
+  },
+  {
+    "id": "b0dee219-f06e-4005-a327-91661c055764",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "Who painted the Mona Lisa?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Van Gogh"
+    ],
+    "correct_answer": "Leonardo da Vinci",
+    "explanation": "Da Vinci painted it in the early 16th century."
+  },
+  {
+    "id": "a3ab95f1-f04b-41dc-a962-d930d78fdb4b",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "How many primary colors are there?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "3",
+    "explanation": "There are three primary colors."
+  },
+  {
+    "id": "4203060b-811c-42de-8389-4eb16694c7e5",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Which country invented chess?",
+    "options": [
+      "India",
+      "China",
+      "Persia",
+      "Russia"
+    ],
+    "correct_answer": "India",
+    "explanation": "Originated in India around 600 AD."
+  },
+  {
+    "id": "4c10418e-6b6e-4f30-96aa-9249bae632be",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the most abundant isotope in the universe?",
+    "options": [
+      "Hydrogen-1",
+      "Helium-4",
+      "Carbon-12",
+      "Oxygen-16"
+    ],
+    "correct_answer": "Hydrogen-1",
+    "explanation": "Makes up 75% of visible matter."
+  },
+  {
+    "id": "6161495c-eb31-4943-8521-0dbd58730128",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What is a baby dog called?",
+    "options": [
+      "Puppy",
+      "Kitten",
+      "Cub",
+      "Calf"
+    ],
+    "correct_answer": "Puppy",
+    "explanation": "A baby dog is called a puppy."
+  },
+  {
+    "id": "263cc774-56db-4efc-98d0-bc5f445bf574",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Who developed the theory of evolution?",
+    "options": [
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Louis Pasteur",
+      "Alexander Fleming"
+    ],
+    "correct_answer": "Charles Darwin",
+    "explanation": "Published 'Origin of Species' in 1859."
+  },
+  {
+    "id": "d719a7b8-74d6-4544-960a-6f3016b41e8e",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the largest volcano in the solar system?",
+    "options": [
+      "Olympus Mons",
+      "Mauna Loa",
+      "Mount Everest",
+      "Kilimanjaro"
+    ],
+    "correct_answer": "Olympus Mons",
+    "explanation": "Located on Mars."
+  },
+  {
+    "id": "725f779d-b23c-4632-b990-5632b12a4d8b",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the most expensive spice by weight?",
+    "options": [
+      "Saffron",
+      "Vanilla",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "correct_answer": "Saffron",
+    "explanation": "Can cost up to $11,000 per pound."
+  },
+  {
+    "id": "39c4c062-6659-4314-b182-168aab579850",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the largest species of tree?",
+    "options": [
+      "Giant Sequoia",
+      "Redwood",
+      "Cedar",
+      "Pine"
+    ],
+    "correct_answer": "Giant Sequoia",
+    "explanation": "Can grow over 300 feet tall."
+  },
+  {
+    "id": "687d43b0-c5e6-4911-905d-d1e57256daa0",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Who wrote 'War and Peace'?",
+    "options": [
+      "Leo Tolstoy",
+      "Fyodor Dostoevsky",
+      "Anton Chekhov",
+      "Ivan Turgenev"
+    ],
+    "correct_answer": "Leo Tolstoy",
+    "explanation": "Published between 1865 and 1869."
+  },
+  {
+    "id": "36a0c6ac-a7eb-46c5-bf12-1fd21bf12ea6",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "What is the most abundant metal in Earth's crust?",
+    "options": [
+      "Aluminum",
+      "Iron",
+      "Copper",
+      "Gold"
+    ],
+    "correct_answer": "Aluminum",
+    "explanation": "Aluminum makes up about 8% of Earth's crust."
+  },
+  {
+    "id": "cc7eb174-8987-4721-8d85-fa67e8a30709",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "Which element has the highest melting point?",
+    "options": [
+      "Tungsten",
+      "Carbon",
+      "Titanium",
+      "Platinum"
+    ],
+    "correct_answer": "Tungsten",
+    "explanation": "Melts at 3,422°C (6,192°F)."
+  },
+  {
+    "id": "a2eb3f92-5f3f-4055-8a2d-6da1fd66b44e",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the deepest hole ever drilled by humans?",
+    "options": [
+      "Kola Superdeep",
+      "Sakhalin-I",
+      "Deepwater Horizon",
+      "BD-04"
+    ],
+    "correct_answer": "Kola Superdeep",
+    "explanation": "Reaches 12,262 meters deep."
+  },
+  {
+    "id": "694ec472-8709-4dcb-a9bf-2540a29120de",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Water",
+      "Sunlight",
+      "Soil"
+    ],
+    "correct_answer": "Chlorophyll",
+    "explanation": "Chlorophyll makes plants appear green."
+  },
+  {
+    "id": "0aeebe1d-e0e1-4891-b18a-5c32ccca4295",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What color do you get when you mix red and blue?",
+    "options": [
+      "Purple",
+      "Green",
+      "Orange",
+      "Brown"
+    ],
+    "correct_answer": "Purple",
+    "explanation": "Red and blue make purple."
+  },
+  {
+    "id": "0e3408a3-8e1f-483c-a611-28020f70a706",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What is the main function of roots in a plant?",
+    "options": [
+      "Absorb water",
+      "Make food",
+      "Produce seeds",
+      "Grow leaves"
+    ],
+    "correct_answer": "Absorb water",
+    "explanation": "Roots mainly absorb water and nutrients."
+  },
+  {
+    "id": "dcceaf2c-b85c-470d-9d6a-91bc710cec9a",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "How many zeros are in one hundred?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct_answer": "2",
+    "explanation": "The number 100 has two zeros."
+  },
+  {
+    "id": "acd47e40-98d3-4f4d-aff7-f21c647d59cc",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which mountain range is the longest in the world?",
+    "options": [
+      "Andes",
+      "Himalayas",
+      "Rockies",
+      "Alps"
+    ],
+    "correct_answer": "Andes",
+    "explanation": "The Andes are about 7,000 km long."
+  },
+  {
+    "id": "7d3b7df6-7b8d-485f-ad75-113969ef3aac",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "Which element has the symbol 'Fe'?",
+    "options": [
+      "Iron",
+      "Silver",
+      "Gold",
+      "Copper"
+    ],
+    "correct_answer": "Iron",
+    "explanation": "Fe comes from the Latin word Ferrum."
+  },
+  {
+    "id": "9c743d0a-fee3-4464-b90c-8da0c079b9ba",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "Who painted the Mona Lisa?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Van Gogh"
+    ],
+    "correct_answer": "Leonardo da Vinci",
+    "explanation": "Da Vinci painted it in the early 16th century."
+  },
+  {
+    "id": "387ce270-15cb-49cc-b9e4-ea526edd815c",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "What is the capital of Brazil?",
+    "options": [
+      "Brasilia",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correct_answer": "Brasilia",
+    "explanation": "Brasilia became the capital in 1960."
+  },
+  {
+    "id": "bfc5723c-d3f8-4c7d-8caa-ee199cc74446",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What color is a stop light when it's time to stop?",
+    "options": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "correct_answer": "Red",
+    "explanation": "Red means stop in traffic signals."
+  },
+  {
+    "id": "034c022c-b2e0-4006-9fed-808eb87871dd",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the largest known molecule?",
+    "options": [
+      "Chromosome 1",
+      "PG5",
+      "Titin",
+      "DNA"
+    ],
+    "correct_answer": "Chromosome 1",
+    "explanation": "Contains 249 million base pairs."
+  },
+  {
+    "id": "a01b714a-d497-40aa-92c3-7affdb4da5a4",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "Which planet is known as the Red Planet?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Venus"
+    ],
+    "correct_answer": "Mars",
+    "explanation": "Mars looks red due to iron oxide on its surface."
+  },
+  {
+    "id": "8e32d8ab-faf4-44e8-aa64-22c795c4b433",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the shape of a stop sign?",
+    "options": [
+      "Octagon",
+      "Square",
+      "Circle",
+      "Triangle"
+    ],
+    "correct_answer": "Octagon",
+    "explanation": "Stop signs have 8 sides."
+  },
+  {
+    "id": "13ff64d2-a84b-43eb-89b2-0b6f7ec6f5f3",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the half-life of Carbon-14?",
+    "options": [
+      "5,730 years",
+      "4,730 years",
+      "6,730 years",
+      "3,730 years"
+    ],
+    "correct_answer": "5,730 years",
+    "explanation": "Used in radiocarbon dating."
+  },
+  {
+    "id": "cf5185c1-e2fa-42df-809d-389c0333597b",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "What is the capital of Iceland?",
+    "options": [
+      "Reykjavik",
+      "Helsinki",
+      "Oslo",
+      "Copenhagen"
+    ],
+    "correct_answer": "Reykjavik",
+    "explanation": "Reykjavik is the capital and largest city of Iceland."
+  },
+  {
+    "id": "d73d222c-b032-4bdb-a1f0-141edfd9108c",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What is the name of the longest known cave system on Earth?",
+    "options": [
+      "Mammoth Cave",
+      "Son Doong",
+      "Jewel Cave",
+      "Sistema Sac Actun"
+    ],
+    "correct_answer": "Mammoth Cave",
+    "explanation": "Over 400 miles mapped in Kentucky."
+  },
+  {
+    "id": "e39645d1-b928-4249-a134-b77968435508",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the hardest natural substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Steel"
+    ],
+    "correct_answer": "Diamond",
+    "explanation": "Diamond is the hardest natural material."
+  },
+  {
+    "id": "15ab0e78-1991-4b08-87ef-1a8c3dff8e9c",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the strongest muscle in the human body?",
+    "options": [
+      "Masseter",
+      "Biceps",
+      "Quadriceps",
+      "Gluteus Maximus"
+    ],
+    "correct_answer": "Masseter",
+    "explanation": "The jaw muscle is pound-for-pound strongest."
+  },
+  {
+    "id": "aab3b3e2-1a24-4afa-aec5-21b810124632",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Who painted 'The Starry Night'?",
+    "options": [
+      "Van Gogh",
+      "Monet",
+      "Picasso",
+      "Da Vinci"
+    ],
+    "correct_answer": "Van Gogh",
+    "explanation": "Van Gogh painted it in 1889."
+  },
+  {
+    "id": "d56a5a47-0a7e-4a3b-bc03-512002e8615c",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "b2510ac0-cf37-404b-a934-ad73723c2405",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What year did World War II end?",
+    "options": [
+      "1940",
+      "1942",
+      "1945",
+      "1948"
+    ],
+    "correct_answer": "1945",
+    "explanation": "World War II ended in 1945."
+  },
+  {
+    "id": "88b31b19-b91d-4a5e-bfd3-cc67d67e11aa",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "Who invented the telephone?",
+    "options": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Isaac Newton"
+    ],
+    "correct_answer": "Alexander Graham Bell",
+    "explanation": "Bell invented the telephone in 1876."
+  },
+  {
+    "id": "672e7f9a-c44e-42be-b0c0-b558659da4db",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Which ancient wonder was actually a lighthouse?",
+    "options": [
+      "Pharos",
+      "Colossus",
+      "Mausoleum",
+      "Gardens"
+    ],
+    "correct_answer": "Pharos",
+    "explanation": "The Lighthouse of Alexandria."
+  },
+  {
+    "id": "7ab740a9-3fb2-41a0-b9d4-02677e822ad5",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which particle was the last to be discovered in the Standard Model?",
+    "options": [
+      "Higgs Boson",
+      "Top Quark",
+      "Tau Neutrino",
+      "Z Boson"
+    ],
+    "correct_answer": "Higgs Boson",
+    "explanation": "Discovered in 2012 at CERN."
+  },
+  {
+    "id": "77c8211c-646e-4851-a159-75e9f6528337",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "Who discovered nuclear fission?",
+    "options": [
+      "Otto Hahn",
+      "Marie Curie",
+      "Enrico Fermi",
+      "Ernest Rutherford"
+    ],
+    "correct_answer": "Otto Hahn",
+    "explanation": "Discovered in 1938."
+  },
+  {
+    "id": "5be9d670-3b71-4b3b-a9b0-6259cad4f106",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "Which planet is Earth's nearest neighbor?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus is the closest planet to Earth."
+  },
+  {
+    "id": "4e966537-efe5-473d-bdaa-811f3474f234",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "Which country has the most islands?",
+    "options": [
+      "Sweden",
+      "Norway",
+      "Finland",
+      "Denmark"
+    ],
+    "correct_answer": "Sweden",
+    "explanation": "Sweden has over 267,570 islands."
+  },
+  {
+    "id": "544ca3b6-136c-4b25-a3d6-8d828b0d8525",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Who invented the telephone?",
+    "options": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Isaac Newton"
+    ],
+    "correct_answer": "Alexander Graham Bell",
+    "explanation": "Bell invented the telephone in 1876."
+  },
+  {
+    "id": "0549aee5-df70-4d8b-8d4d-83085cf0bc7c",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What color is a banana's peel before it's ripe?",
+    "options": [
+      "Green",
+      "Yellow",
+      "Brown",
+      "Red"
+    ],
+    "correct_answer": "Green",
+    "explanation": "Unripe bananas have green peels."
+  },
+  {
+    "id": "8f5ad4f3-4c72-4136-9d9d-ea8fafb85ad7",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What is the capital of Canada?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "correct_answer": "Ottawa",
+    "explanation": "Ottawa is the capital of Canada."
+  },
+  {
+    "id": "b78c2084-1101-45e7-93cc-733e1201825e",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the capital of Brazil?",
+    "options": [
+      "Brasilia",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correct_answer": "Brasilia",
+    "explanation": "Brasilia became the capital in 1960."
+  },
+  {
+    "id": "79385ae2-bfd2-4e51-9909-4ed663f3adda",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "How many continents are there?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_answer": "7",
+    "explanation": "There are 7 continents on Earth."
+  },
+  {
+    "id": "065ee2dc-d46d-4086-820e-0263d0480740",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the largest species of tree?",
+    "options": [
+      "Giant Sequoia",
+      "Redwood",
+      "Cedar",
+      "Pine"
+    ],
+    "correct_answer": "Giant Sequoia",
+    "explanation": "Can grow over 300 feet tall."
+  },
+  {
+    "id": "6244bbd0-cdfc-4627-a77a-f087da21505e",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What is the opposite of hot?",
+    "options": [
+      "Cold",
+      "Warm",
+      "Cool",
+      "Mild"
+    ],
+    "correct_answer": "Cold",
+    "explanation": "Cold is the opposite of hot on the temperature scale."
+  },
+  {
+    "id": "65ce507e-552c-4a7f-81c4-0dbcd532b194",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What is the most expensive spice by weight?",
+    "options": [
+      "Saffron",
+      "Vanilla",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "correct_answer": "Saffron",
+    "explanation": "Can cost up to $11,000 per pound."
+  },
+  {
+    "id": "33442f28-bcdd-4188-9ddc-9bc443a61054",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the largest volcano in the solar system?",
+    "options": [
+      "Olympus Mons",
+      "Mauna Loa",
+      "Mount Everest",
+      "Kilimanjaro"
+    ],
+    "correct_answer": "Olympus Mons",
+    "explanation": "Located on Mars."
+  },
+  {
+    "id": "39cdbd1c-fe9d-4c14-a17e-54ddfc87318b",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the largest species of tree?",
+    "options": [
+      "Giant Sequoia",
+      "Redwood",
+      "Cedar",
+      "Pine"
+    ],
+    "correct_answer": "Giant Sequoia",
+    "explanation": "Can grow over 300 feet tall."
+  },
+  {
+    "id": "227dfd85-d4d4-48d9-8914-e3f33359e6bd",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Who was the first person to walk on the moon?",
+    "options": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "John Glenn"
+    ],
+    "correct_answer": "Neil Armstrong",
+    "explanation": "This happened on July 20, 1969."
+  },
+  {
+    "id": "3a4a5376-dec5-4183-80fc-fc400de7f201",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which animal has black and white stripes?",
+    "options": [
+      "Zebra",
+      "Lion",
+      "Giraffe",
+      "Elephant"
+    ],
+    "correct_answer": "Zebra",
+    "explanation": "Zebras have distinctive black and white stripes."
+  },
+  {
+    "id": "4c3b3b7d-7465-4796-8b0f-fb5c0f7310fd",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What type of animal is a penguin?",
+    "options": [
+      "Bird",
+      "Fish",
+      "Mammal",
+      "Reptile"
+    ],
+    "correct_answer": "Bird",
+    "explanation": "Penguins are flightless birds."
+  },
+  {
+    "id": "09e21317-666e-43f5-b70a-a044704e41f3",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "Who developed the first quantum computer?",
+    "options": [
+      "IBM",
+      "Google",
+      "D-Wave",
+      "Microsoft"
+    ],
+    "correct_answer": "D-Wave",
+    "explanation": "First commercial quantum computer."
+  },
+  {
+    "id": "94e09270-182e-4d5e-ae5a-fbe0639a8511",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Which instrument has 88 keys?",
+    "options": [
+      "Piano",
+      "Organ",
+      "Harpsichord",
+      "Synthesizer"
+    ],
+    "correct_answer": "Piano",
+    "explanation": "A standard piano has 88 keys."
+  },
+  {
+    "id": "bad48088-abc9-4d04-9b69-6b00f4fa6a62",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the strongest muscle in the human body?",
+    "options": [
+      "Masseter",
+      "Biceps",
+      "Quadriceps",
+      "Gluteus Maximus"
+    ],
+    "correct_answer": "Masseter",
+    "explanation": "The jaw muscle is pound-for-pound strongest."
+  },
+  {
+    "id": "964c57b9-a7c9-4092-95ef-6a3b33cfae2a",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What do you call frozen water?",
+    "options": [
+      "Ice",
+      "Steam",
+      "Vapor",
+      "Snow"
+    ],
+    "correct_answer": "Ice",
+    "explanation": "Water becomes ice when frozen."
+  },
+  {
+    "id": "5d3d63f9-17c0-401d-b480-c554cb578bd7",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "What is the largest species of shark?",
+    "options": [
+      "Whale Shark",
+      "Great White",
+      "Hammerhead",
+      "Tiger Shark"
+    ],
+    "correct_answer": "Whale Shark",
+    "explanation": "Whale sharks can grow up to 40 feet."
+  },
+  {
+    "id": "364c92e5-4c79-4666-9f67-4d8c688dd3bd",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the strongest muscle in the human body?",
+    "options": [
+      "Masseter",
+      "Biceps",
+      "Quadriceps",
+      "Gluteus Maximus"
+    ],
+    "correct_answer": "Masseter",
+    "explanation": "The jaw muscle is pound-for-pound strongest."
+  },
+  {
+    "id": "8ed0453a-893d-4f89-bfff-0adbc2dab6eb",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "Which sense do you use to smell things?",
+    "options": [
+      "Nose",
+      "Eyes",
+      "Ears",
+      "Tongue"
+    ],
+    "correct_answer": "Nose",
+    "explanation": "The nose is used for smelling."
+  },
+  {
+    "id": "e6b2752c-d14c-4c63-9b7e-24fcb3f8d67a",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the smallest known virus?",
+    "options": [
+      "Porcine Circovirus",
+      "Bacteriophage",
+      "Poliovirus",
+      "Rhinovirus"
+    ],
+    "correct_answer": "Porcine Circovirus",
+    "explanation": "Only 17 nanometers."
+  },
+  {
+    "id": "1050d707-5430-4605-adb1-6d0206edf31e",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the largest moon in our solar system?",
+    "options": [
+      "Ganymede",
+      "Titan",
+      "Europa",
+      "Io"
+    ],
+    "correct_answer": "Ganymede",
+    "explanation": "Ganymede is Jupiter's largest moon."
+  },
+  {
+    "id": "daa599d9-3678-459e-9c46-3e1a1c990338",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "Which civilization first used steel?",
+    "options": [
+      "Hittites",
+      "Chinese",
+      "Indians",
+      "Persians"
+    ],
+    "correct_answer": "Hittites",
+    "explanation": "Around 1400 BCE."
+  },
+  {
+    "id": "6d205734-a640-43d4-9025-37ad4090d100",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the capital of Canada?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "correct_answer": "Ottawa",
+    "explanation": "Ottawa is the capital of Canada."
+  },
+  {
+    "id": "f15ce887-3bdc-41e4-9def-8ed5fde72c9f",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "Which element has the atomic number 1?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Lithium",
+      "Carbon"
+    ],
+    "correct_answer": "Hydrogen",
+    "explanation": "Hydrogen is the first element."
+  },
+  {
+    "id": "dad9a085-fea1-41ef-9307-45d0e675a219",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "Which element has the highest melting point?",
+    "options": [
+      "Tungsten",
+      "Carbon",
+      "Titanium",
+      "Platinum"
+    ],
+    "correct_answer": "Tungsten",
+    "explanation": "Melts at 3,422°C (6,192°F)."
+  },
+  {
+    "id": "cb85eb24-d8c4-4b60-b600-4ee3b3da3571",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "What is the smallest known virus?",
+    "options": [
+      "Porcine Circovirus",
+      "Bacteriophage",
+      "Poliovirus",
+      "Rhinovirus"
+    ],
+    "correct_answer": "Porcine Circovirus",
+    "explanation": "Only 17 nanometers."
+  },
+  {
+    "id": "c5d9cfaf-1974-421c-b44a-9556a5e5ed7f",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What is the most efficient known enzyme?",
+    "options": [
+      "Catalase",
+      "Carbonic Anhydrase",
+      "ATP Synthase",
+      "DNA Polymerase"
+    ],
+    "correct_answer": "Catalase",
+    "explanation": "Processes millions per second."
+  },
+  {
+    "id": "7502730c-40ce-46ec-8f2a-2cc71ac2b16c",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "Who invented the telephone?",
+    "options": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Isaac Newton"
+    ],
+    "correct_answer": "Alexander Graham Bell",
+    "explanation": "Bell invented the telephone in 1876."
+  },
+  {
+    "id": "c6ce0b53-0d49-41a6-8e36-d553bb2232b3",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the capital of Brazil?",
+    "options": [
+      "Brasilia",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correct_answer": "Brasilia",
+    "explanation": "Brasilia became the capital in 1960."
+  },
+  {
+    "id": "6f002484-f12d-4321-8e8b-ebbd1af2b476",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What do humans breathe out?",
+    "options": [
+      "Carbon Dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "correct_answer": "Carbon Dioxide",
+    "explanation": "Humans exhale carbon dioxide."
+  },
+  {
+    "id": "0ef58423-2dda-4198-82c6-1d1704b41ea0",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "What is the deepest point on Earth?",
+    "options": [
+      "Mariana Trench",
+      "Puerto Rico Trench",
+      "Java Trench",
+      "Tonga Trench"
+    ],
+    "correct_answer": "Mariana Trench",
+    "explanation": "It's about 11,034 meters deep."
+  },
+  {
+    "id": "66da3ed1-8d8f-404a-98f3-3f669c7cb41e",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "What is the fastest bird in the world?",
+    "options": [
+      "Peregrine Falcon",
+      "Eagle",
+      "Hawk",
+      "Swift"
+    ],
+    "correct_answer": "Peregrine Falcon",
+    "explanation": "Can dive at speeds over 240 mph."
+  },
+  {
+    "id": "773cf04c-9742-42ed-8b7f-2f80087cb714",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the hardest working muscle in the body?",
+    "options": [
+      "Heart",
+      "Jaw",
+      "Leg",
+      "Arm"
+    ],
+    "correct_answer": "Heart",
+    "explanation": "The heart beats about 100,000 times daily."
+  },
+  {
+    "id": "2d17401c-2e9d-45bd-8bd7-7c780a9cd324",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which philosopher said 'I think, therefore I am'?",
+    "options": [
+      "Descartes",
+      "Plato",
+      "Aristotle",
+      "Socrates"
+    ],
+    "correct_answer": "Descartes",
+    "explanation": "From his work 'Discourse on the Method'."
+  },
+  {
+    "id": "c47d212d-8236-4c88-bb1e-5d7fe0437424",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the main color of the sky on a clear day?",
+    "options": [
+      "Blue",
+      "Gray",
+      "White",
+      "Green"
+    ],
+    "correct_answer": "Blue",
+    "explanation": "The sky appears blue on clear days."
+  },
+  {
+    "id": "d9ac0046-7798-4061-ab31-5f1c0cb999e9",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Which civilization first used the concept of zero in mathematics?",
+    "options": [
+      "Babylonians",
+      "Greeks",
+      "Romans",
+      "Egyptians"
+    ],
+    "correct_answer": "Babylonians",
+    "explanation": "Used as a placeholder in 300 BC."
+  },
+  {
+    "id": "21c940c5-64c4-4ddb-b9b7-4cede93953f5",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which sense do you use to smell things?",
+    "options": [
+      "Nose",
+      "Eyes",
+      "Ears",
+      "Tongue"
+    ],
+    "correct_answer": "Nose",
+    "explanation": "The nose is used for smelling."
+  },
+  {
+    "id": "76ba52f2-56d3-46b0-a347-f40d4dd2f8a8",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which philosopher said 'I think, therefore I am'?",
+    "options": [
+      "Descartes",
+      "Plato",
+      "Aristotle",
+      "Socrates"
+    ],
+    "correct_answer": "Descartes",
+    "explanation": "From his work 'Discourse on the Method'."
+  },
+  {
+    "id": "16ff9e65-ee5b-48de-a356-bda9b7d389f3",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Who painted the Mona Lisa?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Van Gogh"
+    ],
+    "correct_answer": "Leonardo da Vinci",
+    "explanation": "Da Vinci painted it in the early 16th century."
+  },
+  {
+    "id": "d2a7a607-e06b-4d48-bceb-3cff0f9c4924",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What do humans breathe out?",
+    "options": [
+      "Carbon Dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "correct_answer": "Carbon Dioxide",
+    "explanation": "Humans exhale carbon dioxide."
+  },
+  {
+    "id": "34edf450-9b60-4443-af22-1be33c1d3f76",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What is the capital of Japan?",
+    "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "correct_answer": "Tokyo",
+    "explanation": "Tokyo is the capital and largest city of Japan."
+  },
+  {
+    "id": "7a84902a-acc3-4063-afa4-6e0f64b5d619",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the largest known impact crater on Earth?",
+    "options": [
+      "Vredefort",
+      "Chicxulub",
+      "Sudbury",
+      "Manicouagan"
+    ],
+    "correct_answer": "Vredefort",
+    "explanation": "300 km wide in South Africa."
+  },
+  {
+    "id": "0f3709e4-c010-4af1-8d02-ddbd80138421",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "How many primary colors are there?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "3",
+    "explanation": "There are three primary colors."
+  },
+  {
+    "id": "7fee8fff-6d18-4734-9944-9f036bc5f4c6",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "Who painted the ceiling of the Sistine Chapel?",
+    "options": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Botticelli"
+    ],
+    "correct_answer": "Michelangelo",
+    "explanation": "He painted it between 1508 and 1512."
+  },
+  {
+    "id": "f11de745-9511-4254-8fb4-1d45922bca98",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "Which mountain range is the longest in the world?",
+    "options": [
+      "Andes",
+      "Himalayas",
+      "Rockies",
+      "Alps"
+    ],
+    "correct_answer": "Andes",
+    "explanation": "The Andes are about 7,000 km long."
+  },
+  {
+    "id": "1e9147fe-a93d-4689-af74-ad7983b4a1df",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "Which planet is known as the Red Planet?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Venus"
+    ],
+    "correct_answer": "Mars",
+    "explanation": "Mars looks red due to iron oxide on its surface."
+  },
+  {
+    "id": "ab08bb11-105d-49c8-b2ec-f0ef093a227d",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Who invented the light bulb?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Benjamin Franklin"
+    ],
+    "correct_answer": "Thomas Edison",
+    "explanation": "Edison patented it in 1879."
+  },
+  {
+    "id": "28bf5927-28dd-4eb1-8101-4d8007788800",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "How many zeros are in one hundred?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct_answer": "2",
+    "explanation": "The number 100 has two zeros."
+  },
+  {
+    "id": "649b032b-f7c2-4ee2-9fd2-0a9433e0ebfa",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the capital of Egypt?",
+    "options": [
+      "Cairo",
+      "Alexandria",
+      "Giza",
+      "Luxor"
+    ],
+    "correct_answer": "Cairo",
+    "explanation": "Cairo is the largest city in the Arab world."
+  },
+  {
+    "id": "9eab7129-4de6-4358-bb81-72ba1457a5eb",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "What is the capital of Australia?",
+    "options": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "correct_answer": "Canberra",
+    "explanation": "Canberra is Australia's capital city."
+  },
+  {
+    "id": "60344d4d-f273-4219-a03c-6830cc061a53",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Who first synthesized diamondoids?",
+    "options": [
+      "Vladimir Prelog",
+      "Robert Woodward",
+      "Leopold Ruzicka",
+      "Emil Fischer"
+    ],
+    "correct_answer": "Vladimir Prelog",
+    "explanation": "Synthesized in 1941."
+  },
+  {
+    "id": "aed8264e-e4aa-4066-8df8-d512691417e4",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "Who painted 'The Last Supper'?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Botticelli"
+    ],
+    "correct_answer": "Leonardo da Vinci",
+    "explanation": "Completed around 1498."
+  },
+  {
+    "id": "786f7e9a-7d19-471c-a3a9-36bd508d9475",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What are baby cats called?",
+    "options": [
+      "Kittens",
+      "Puppies",
+      "Cubs",
+      "Chicks"
+    ],
+    "correct_answer": "Kittens",
+    "explanation": "Baby cats are called kittens."
+  },
+  {
+    "id": "e0b01038-d25e-4545-bc7a-67161d83dc83",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "Which country gifted the Statue of Liberty to the US?",
+    "options": [
+      "France",
+      "England",
+      "Italy",
+      "Spain"
+    ],
+    "correct_answer": "France",
+    "explanation": "It was a gift in 1886."
+  },
+  {
+    "id": "d63b023b-54d9-4f82-bb3f-042aa2b7e0a7",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What is the capital of Japan?",
+    "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "correct_answer": "Tokyo",
+    "explanation": "Tokyo is the capital and largest city of Japan."
+  },
+  {
+    "id": "d353104c-0691-424c-86b2-f2dab71a09c5",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "Who invented the light bulb?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Benjamin Franklin"
+    ],
+    "correct_answer": "Thomas Edison",
+    "explanation": "Edison patented it in 1879."
+  },
+  {
+    "id": "448a1783-b39f-495e-b572-c22ced1395ea",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Who invented the light bulb?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Benjamin Franklin"
+    ],
+    "correct_answer": "Thomas Edison",
+    "explanation": "Edison patented it in 1879."
+  },
+  {
+    "id": "4d77ab42-4660-49eb-83f1-13787e70d246",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the capital of Egypt?",
+    "options": [
+      "Cairo",
+      "Alexandria",
+      "Giza",
+      "Luxor"
+    ],
+    "correct_answer": "Cairo",
+    "explanation": "Cairo is the largest city in the Arab world."
+  },
+  {
+    "id": "315ca789-0c02-463b-b3e2-3a89c869e5a0",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What is the speed of light?",
+    "options": [
+      "300,000 km/s",
+      "200,000 km/s",
+      "400,000 km/s",
+      "500,000 km/s"
+    ],
+    "correct_answer": "300,000 km/s",
+    "explanation": "Light travels at 300,000 kilometers per second."
+  },
+  {
+    "id": "36ca6963-1851-4297-a010-90a39722f4e7",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What is the primary color of a banana?",
+    "options": [
+      "Yellow",
+      "Green",
+      "Brown",
+      "Red"
+    ],
+    "correct_answer": "Yellow",
+    "explanation": "Ripe bananas are typically yellow."
+  },
+  {
+    "id": "d15da66d-3fd1-4eaa-9f5d-d3a0a5204a51",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "What is the largest species of tree?",
+    "options": [
+      "Giant Sequoia",
+      "Redwood",
+      "Cedar",
+      "Pine"
+    ],
+    "correct_answer": "Giant Sequoia",
+    "explanation": "Can grow over 300 feet tall."
+  },
+  {
+    "id": "2ba81c28-24f3-421b-b588-d3640be7d56f",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which element was the last naturally occurring one to be discovered?",
+    "options": [
+      "Francium",
+      "Uranium",
+      "Plutonium",
+      "Radium"
+    ],
+    "correct_answer": "Francium",
+    "explanation": "Discovered by Marguerite Perey in 1939."
+  },
+  {
+    "id": "a28fe961-5e74-4d2d-ada2-ee2bbd895d91",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "Which month comes after December?",
+    "options": [
+      "January",
+      "February",
+      "March",
+      "April"
+    ],
+    "correct_answer": "January",
+    "explanation": "January is the first month of the year."
+  },
+  {
+    "id": "c05ca64b-5dca-4fc2-87c7-55eeba6b3d16",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Who discovered electricity?",
+    "options": [
+      "Benjamin Franklin",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Michael Faraday"
+    ],
+    "correct_answer": "Benjamin Franklin",
+    "explanation": "Famous kite experiment in 1752."
+  },
+  {
+    "id": "9590a1a9-a22a-483d-8026-713255803267",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "Who wrote 'Romeo and Juliet'?",
+    "options": [
+      "Shakespeare",
+      "Charles Dickens",
+      "Hemingway",
+      "Jane Austen"
+    ],
+    "correct_answer": "Shakespeare",
+    "explanation": "It was written by William Shakespeare."
+  },
+  {
+    "id": "7c1e4f10-4782-48a0-a2ca-bdb531a58bb4",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the capital of Russia?",
+    "options": [
+      "Moscow",
+      "St. Petersburg",
+      "Kiev",
+      "Minsk"
+    ],
+    "correct_answer": "Moscow",
+    "explanation": "Moscow is Russia's capital and largest city."
+  },
+  {
+    "id": "4802cd13-31dc-4e5c-94de-405f0adb1732",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "Which animal has black and white stripes?",
+    "options": [
+      "Zebra",
+      "Lion",
+      "Giraffe",
+      "Elephant"
+    ],
+    "correct_answer": "Zebra",
+    "explanation": "Zebras have distinctive black and white stripes."
+  },
+  {
+    "id": "9b9e6747-8077-492a-9670-79c93e073cdc",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "What is the name of the longest known cave system on Earth?",
+    "options": [
+      "Mammoth Cave",
+      "Son Doong",
+      "Jewel Cave",
+      "Sistema Sac Actun"
+    ],
+    "correct_answer": "Mammoth Cave",
+    "explanation": "Over 400 miles mapped in Kentucky."
+  },
+  {
+    "id": "95d678c3-11a4-4692-8fb1-e5f07b255e8c",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the name of the longest known cave system on Earth?",
+    "options": [
+      "Mammoth Cave",
+      "Son Doong",
+      "Jewel Cave",
+      "Sistema Sac Actun"
+    ],
+    "correct_answer": "Mammoth Cave",
+    "explanation": "Over 400 miles mapped in Kentucky."
+  },
+  {
+    "id": "680bc0b2-7976-4e8a-ac59-10144196598c",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the smallest known virus?",
+    "options": [
+      "Porcine Circovirus",
+      "Bacteriophage",
+      "Poliovirus",
+      "Rhinovirus"
+    ],
+    "correct_answer": "Porcine Circovirus",
+    "explanation": "Only 17 nanometers."
+  },
+  {
+    "id": "abb228af-b331-4407-90c1-1f07050d865a",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Who painted 'The Last Supper'?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Botticelli"
+    ],
+    "correct_answer": "Leonardo da Vinci",
+    "explanation": "Completed around 1498."
+  },
+  {
+    "id": "852c5555-a39b-4889-b83e-245763c79bd9",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "Which direction does the Sun rise?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "correct_answer": "East",
+    "explanation": "The Sun rises in the east and sets in the west."
+  },
+  {
+    "id": "35c3d780-45ee-441f-adcf-ab70848961af",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Water",
+      "Sunlight",
+      "Soil"
+    ],
+    "correct_answer": "Chlorophyll",
+    "explanation": "Chlorophyll makes plants appear green."
+  },
+  {
+    "id": "9fa4829a-abe9-4cd1-a007-860d9716d867",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "e23c17fb-5614-44ef-aebf-0c0446d620e4",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "Who first synthesized diamondoids?",
+    "options": [
+      "Vladimir Prelog",
+      "Robert Woodward",
+      "Leopold Ruzicka",
+      "Emil Fischer"
+    ],
+    "correct_answer": "Vladimir Prelog",
+    "explanation": "Synthesized in 1941."
+  },
+  {
+    "id": "ef338c44-eff4-4427-a981-0dcdab7cc41b",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the main component of the Sun?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Oxygen",
+      "Carbon"
+    ],
+    "correct_answer": "Hydrogen",
+    "explanation": "The Sun is composed mostly of hydrogen."
+  },
+  {
+    "id": "6cbe0644-ac92-4295-be89-d6c9af8bcee5",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "Which direction does the Sun rise?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "correct_answer": "East",
+    "explanation": "The Sun rises in the east and sets in the west."
+  },
+  {
+    "id": "96d6bbe6-2ed0-4dba-9f8d-ab6292e6e05c",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "Who developed the theory of general relativity?",
+    "options": [
+      "Einstein",
+      "Newton",
+      "Bohr",
+      "Planck"
+    ],
+    "correct_answer": "Einstein",
+    "explanation": "Albert Einstein developed it in 1915."
+  },
+  {
+    "id": "1c00e1ed-32fc-4380-84fd-6bcc13ec249e",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What percentage of the universe is dark matter?",
+    "options": [
+      "27%",
+      "15%",
+      "35%",
+      "42%"
+    ],
+    "correct_answer": "27%",
+    "explanation": "Dark matter makes up 27% of the universe."
+  },
+  {
+    "id": "a7b459e1-8db7-4d4f-b024-86aea6e1fcc0",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "Which particle travels at exactly the speed of light?",
+    "options": [
+      "Photon",
+      "Neutrino",
+      "Electron",
+      "Tachyon"
+    ],
+    "correct_answer": "Photon",
+    "explanation": "Always moves at c."
+  },
+  {
+    "id": "218b6716-6daf-4870-b34e-6afac1ce47b7",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the most expensive spice by weight?",
+    "options": [
+      "Saffron",
+      "Vanilla",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "correct_answer": "Saffron",
+    "explanation": "Can cost up to $11,000 per pound."
+  },
+  {
+    "id": "955e8114-b30d-41c7-9c70-64104b38cffe",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Which planet rotates clockwise?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus rotates opposite to most planets."
+  },
+  {
+    "id": "1b1f51e1-e5ec-4bc8-a185-8818480e0f30",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "Who painted 'The Starry Night'?",
+    "options": [
+      "Van Gogh",
+      "Monet",
+      "Picasso",
+      "Da Vinci"
+    ],
+    "correct_answer": "Van Gogh",
+    "explanation": "Van Gogh painted it in 1889."
+  },
+  {
+    "id": "a3ce69c8-0560-4087-9d63-bd347ac70db9",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which civilization first used steel?",
+    "options": [
+      "Hittites",
+      "Chinese",
+      "Indians",
+      "Persians"
+    ],
+    "correct_answer": "Hittites",
+    "explanation": "Around 1400 BCE."
+  },
+  {
+    "id": "71fb36a2-61be-402d-afa3-efa52e9f5cb3",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the longest river in the world?",
+    "options": [
+      "Nile",
+      "Amazon",
+      "Mississippi",
+      "Yangtze"
+    ],
+    "correct_answer": "Nile",
+    "explanation": "The Nile River is 6,650 km long."
+  },
+  {
+    "id": "d883bc26-096b-41c4-9129-8b997bbfadc1",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "Who discovered electricity?",
+    "options": [
+      "Benjamin Franklin",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Michael Faraday"
+    ],
+    "correct_answer": "Benjamin Franklin",
+    "explanation": "Famous kite experiment in 1752."
+  },
+  {
+    "id": "47cce64d-8023-4743-a0dd-904ccfe98f14",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the largest volcano in the solar system?",
+    "options": [
+      "Olympus Mons",
+      "Mauna Loa",
+      "Mount Everest",
+      "Kilimanjaro"
+    ],
+    "correct_answer": "Olympus Mons",
+    "explanation": "Located on Mars."
+  },
+  {
+    "id": "0de7b8ac-65eb-46a9-a2aa-c1b689e28b89",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "How many zeros are in one hundred?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct_answer": "2",
+    "explanation": "The number 100 has two zeros."
+  },
+  {
+    "id": "3652a754-c114-4d67-acac-070ff44ba461",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the most precise atomic clock?",
+    "options": [
+      "Strontium Clock",
+      "Cesium Clock",
+      "Hydrogen Maser",
+      "Optical Lattice"
+    ],
+    "correct_answer": "Strontium Clock",
+    "explanation": "Accurate to 10^-19 seconds."
+  },
+  {
+    "id": "e5bb0a00-b03d-48cc-a985-3520b2ca3b60",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "Who proved that the Earth revolves around the Sun?",
+    "options": [
+      "Copernicus",
+      "Galileo",
+      "Kepler",
+      "Newton"
+    ],
+    "correct_answer": "Copernicus",
+    "explanation": "Published his theory in 1543."
+  },
+  {
+    "id": "57563585-73a5-40a2-8f88-1996900dc274",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the most complex known chemical reaction in nature?",
+    "options": [
+      "Photosynthesis",
+      "Krebs Cycle",
+      "Glycolysis",
+      "Beta Oxidation"
+    ],
+    "correct_answer": "Photosynthesis",
+    "explanation": "Multiple complex steps."
+  },
+  {
+    "id": "fe0fc938-fe1e-4118-ad86-c562620617ed",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "Which meal is eaten in the morning?",
+    "options": [
+      "Breakfast",
+      "Lunch",
+      "Dinner",
+      "Snack"
+    ],
+    "correct_answer": "Breakfast",
+    "explanation": "Breakfast is the first meal of the day."
+  },
+  {
+    "id": "1b647469-894d-47ba-92f6-809f091b3c8e",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "a526a602-82c6-4aec-a35e-dfadd8a65456",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What is the rarest naturally occurring element on Earth?",
+    "options": [
+      "Astatine",
+      "Francium",
+      "Plutonium",
+      "Uranium"
+    ],
+    "correct_answer": "Astatine",
+    "explanation": "Only 28.3 grams exist in Earth's crust."
+  },
+  {
+    "id": "ebee47f2-20a8-4a2e-8a04-8505d7e15b94",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the half-life of Carbon-14?",
+    "options": [
+      "5,730 years",
+      "4,730 years",
+      "6,730 years",
+      "3,730 years"
+    ],
+    "correct_answer": "5,730 years",
+    "explanation": "Used in radiocarbon dating."
+  },
+  {
+    "id": "760e8634-ffa4-4e35-8225-f3b78f8bf6b9",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "Which particle carries the strong nuclear force?",
+    "options": [
+      "Gluon",
+      "Photon",
+      "W Boson",
+      "Z Boson"
+    ],
+    "correct_answer": "Gluon",
+    "explanation": "Binds quarks together."
+  },
+  {
+    "id": "67c71de0-3d4e-4759-8320-c20de72966f0",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the speed of light?",
+    "options": [
+      "300,000 km/s",
+      "200,000 km/s",
+      "400,000 km/s",
+      "500,000 km/s"
+    ],
+    "correct_answer": "300,000 km/s",
+    "explanation": "Light travels at 300,000 kilometers per second."
+  },
+  {
+    "id": "9290eb14-3910-4548-96cf-09c914054550",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What kind of animal is a dolphin?",
+    "options": [
+      "Mammal",
+      "Fish",
+      "Reptile",
+      "Amphibian"
+    ],
+    "correct_answer": "Mammal",
+    "explanation": "Dolphins are marine mammals."
+  },
+  {
+    "id": "aa553595-19b9-41b0-8419-73a2ddd55cf2",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "Who painted the ceiling of the Sistine Chapel?",
+    "options": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Botticelli"
+    ],
+    "correct_answer": "Michelangelo",
+    "explanation": "He painted it between 1508 and 1512."
+  },
+  {
+    "id": "bb182e72-accf-42d2-827e-b363191402a3",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which country gifted the Statue of Liberty to the US?",
+    "options": [
+      "France",
+      "England",
+      "Italy",
+      "Spain"
+    ],
+    "correct_answer": "France",
+    "explanation": "It was a gift in 1886."
+  },
+  {
+    "id": "23a7afa1-fa05-4d55-9724-80a8d150b576",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which element has the atomic number 1?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Lithium",
+      "Carbon"
+    ],
+    "correct_answer": "Hydrogen",
+    "explanation": "Hydrogen is the first element."
+  },
+  {
+    "id": "25f5cead-17bc-49d4-84fc-c229a82b157e",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the rarest naturally occurring element on Earth?",
+    "options": [
+      "Astatine",
+      "Francium",
+      "Plutonium",
+      "Uranium"
+    ],
+    "correct_answer": "Astatine",
+    "explanation": "Only 28.3 grams exist in Earth's crust."
+  },
+  {
+    "id": "c75120d0-dc61-4704-b4af-1cfd8de4e6a8",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which country invented pizza?",
+    "options": [
+      "Italy",
+      "Greece",
+      "France",
+      "Spain"
+    ],
+    "correct_answer": "Italy",
+    "explanation": "Pizza originated in Naples, Italy."
+  },
+  {
+    "id": "9342e49d-68da-4501-8b46-4ef3f96d16bf",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "What is the main function of roots in a plant?",
+    "options": [
+      "Absorb water",
+      "Make food",
+      "Produce seeds",
+      "Grow leaves"
+    ],
+    "correct_answer": "Absorb water",
+    "explanation": "Roots mainly absorb water and nutrients."
+  },
+  {
+    "id": "a7d9f64d-2dfa-4ec3-a51c-5847ab8b3eeb",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What are baby cats called?",
+    "options": [
+      "Kittens",
+      "Puppies",
+      "Cubs",
+      "Chicks"
+    ],
+    "correct_answer": "Kittens",
+    "explanation": "Baby cats are called kittens."
+  },
+  {
+    "id": "f8b040b6-48cb-4d27-9f20-e59b860287f0",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the largest species of shark?",
+    "options": [
+      "Whale Shark",
+      "Great White",
+      "Hammerhead",
+      "Tiger Shark"
+    ],
+    "correct_answer": "Whale Shark",
+    "explanation": "Whale sharks can grow up to 40 feet."
+  },
+  {
+    "id": "9e418f5f-1f72-4078-8432-e4fa0edfb70e",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What type of animal is a penguin?",
+    "options": [
+      "Bird",
+      "Fish",
+      "Mammal",
+      "Reptile"
+    ],
+    "correct_answer": "Bird",
+    "explanation": "Penguins are flightless birds."
+  },
+  {
+    "id": "b9208534-3a94-42c6-8870-1fa7c324a1db",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "How many continents are there?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_answer": "7",
+    "explanation": "There are 7 continents on Earth."
+  },
+  {
+    "id": "3d228de0-1f61-4db3-90f2-05c598b21471",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which animal says 'moo'?",
+    "options": [
+      "Cow",
+      "Pig",
+      "Sheep",
+      "Horse"
+    ],
+    "correct_answer": "Cow",
+    "explanation": "Cows make the sound 'moo'."
+  },
+  {
+    "id": "57e2b59c-5997-4840-92b8-5436dee14d4a",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which instrument has 88 keys?",
+    "options": [
+      "Piano",
+      "Organ",
+      "Harpsichord",
+      "Synthesizer"
+    ],
+    "correct_answer": "Piano",
+    "explanation": "A standard piano has 88 keys."
+  },
+  {
+    "id": "6a02c435-8ad4-4030-8b2a-2ae032296b90",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which is the smallest planet in our solar system?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correct_answer": "Mercury",
+    "explanation": "Mercury is the smallest planet."
+  },
+  {
+    "id": "443b084c-2bd3-49bb-bbb3-c378974bfc28",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the name of the longest known cave system on Earth?",
+    "options": [
+      "Mammoth Cave",
+      "Son Doong",
+      "Jewel Cave",
+      "Sistema Sac Actun"
+    ],
+    "correct_answer": "Mammoth Cave",
+    "explanation": "Over 400 miles mapped in Kentucky."
+  },
+  {
+    "id": "af0b4727-92db-40ef-a8c2-56a3e986fd6b",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Who painted the Mona Lisa?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Van Gogh"
+    ],
+    "correct_answer": "Leonardo da Vinci",
+    "explanation": "Da Vinci painted it in the early 16th century."
+  },
+  {
+    "id": "cba8339f-2016-4d38-bd93-fa0e40cee540",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What is the largest known impact crater on Earth?",
+    "options": [
+      "Vredefort",
+      "Chicxulub",
+      "Sudbury",
+      "Manicouagan"
+    ],
+    "correct_answer": "Vredefort",
+    "explanation": "300 km wide in South Africa."
+  },
+  {
+    "id": "cb4b82fd-c3a6-45d2-b57d-32fcde1d3f9c",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "What is the capital of South Korea?",
+    "options": [
+      "Seoul",
+      "Busan",
+      "Incheon",
+      "Daegu"
+    ],
+    "correct_answer": "Seoul",
+    "explanation": "Seoul is the capital and largest city."
+  },
+  {
+    "id": "f5a403a6-c830-4e6e-b43d-78945f3092f9",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What is the main function of roots in a plant?",
+    "options": [
+      "Absorb water",
+      "Make food",
+      "Produce seeds",
+      "Grow leaves"
+    ],
+    "correct_answer": "Absorb water",
+    "explanation": "Roots mainly absorb water and nutrients."
+  },
+  {
+    "id": "1d4769e9-1276-4618-9800-4baf42f6c13f",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What do you call frozen water?",
+    "options": [
+      "Ice",
+      "Steam",
+      "Vapor",
+      "Snow"
+    ],
+    "correct_answer": "Ice",
+    "explanation": "Water becomes ice when frozen."
+  },
+  {
+    "id": "e22861fc-d493-458d-a5e8-057882fe7b03",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "What is the largest moon of Saturn?",
+    "options": [
+      "Titan",
+      "Enceladus",
+      "Mimas",
+      "Rhea"
+    ],
+    "correct_answer": "Titan",
+    "explanation": "Titan is larger than Mercury."
+  },
+  {
+    "id": "66f7febc-e195-4033-99fb-ff1ef8fd5c6d",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "Which way does the sun set?",
+    "options": [
+      "West",
+      "East",
+      "North",
+      "South"
+    ],
+    "correct_answer": "West",
+    "explanation": "The sun sets in the west."
+  },
+  {
+    "id": "69320765-4988-46d8-9c99-1cb90cd07f3a",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the oldest known written language?",
+    "options": [
+      "Cuneiform",
+      "Hieroglyphs",
+      "Oracle Bone",
+      "Linear A"
+    ],
+    "correct_answer": "Cuneiform",
+    "explanation": "Developed around 3200 BCE."
+  },
+  {
+    "id": "d090b30c-fd82-4ae3-ab08-a83b93121421",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the most spoken language in the world?",
+    "options": [
+      "Mandarin",
+      "English",
+      "Spanish",
+      "Hindi"
+    ],
+    "correct_answer": "Mandarin",
+    "explanation": "Mandarin has the most native speakers."
+  },
+  {
+    "id": "72c49f09-f05e-4ded-8ea1-02a278cd109b",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which season is the coldest?",
+    "options": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "correct_answer": "Winter",
+    "explanation": "Winter is typically the coldest season."
+  },
+  {
+    "id": "57dfb6a7-495b-40a8-b9fa-e06dbcd60071",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "Which civilization invented the number zero?",
+    "options": [
+      "Maya",
+      "Arabs",
+      "Indians",
+      "Chinese"
+    ],
+    "correct_answer": "Maya",
+    "explanation": "Developed independently by the Maya."
+  },
+  {
+    "id": "c1a69c83-4622-479a-bfe3-4dfaf84d8367",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the smallest known virus?",
+    "options": [
+      "Porcine Circovirus",
+      "Bacteriophage",
+      "Poliovirus",
+      "Rhinovirus"
+    ],
+    "correct_answer": "Porcine Circovirus",
+    "explanation": "Only 17 nanometers."
+  },
+  {
+    "id": "d47ab194-e733-4f8c-9da6-8e7ee1a618e7",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Who composed the Fifth Symphony?",
+    "options": [
+      "Beethoven",
+      "Mozart",
+      "Bach",
+      "Tchaikovsky"
+    ],
+    "correct_answer": "Beethoven",
+    "explanation": "Beethoven composed it between 1804 and 1808."
+  },
+  {
+    "id": "2b8ceeff-fbf5-4e58-accc-8cdb438d3203",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "What is the capital of China?",
+    "options": [
+      "Beijing",
+      "Shanghai",
+      "Hong Kong",
+      "Tokyo"
+    ],
+    "correct_answer": "Beijing",
+    "explanation": "Beijing is the capital of China."
+  },
+  {
+    "id": "033f7886-5ae4-48f7-bf38-23fc82fda836",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the most efficient known solar cell material?",
+    "options": [
+      "Gallium Arsenide",
+      "Silicon",
+      "Perovskite",
+      "Cadmium Telluride"
+    ],
+    "correct_answer": "Gallium Arsenide",
+    "explanation": "47.1% efficiency."
+  },
+  {
+    "id": "befbd276-3a9b-4df6-82e6-6f0ca3bba676",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Who was the first person to walk on the moon?",
+    "options": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "John Glenn"
+    ],
+    "correct_answer": "Neil Armstrong",
+    "explanation": "This happened on July 20, 1969."
+  },
+  {
+    "id": "ca58774c-ab74-43f7-84f5-38859c9b5a47",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the oldest known written language?",
+    "options": [
+      "Cuneiform",
+      "Hieroglyphs",
+      "Oracle Bone",
+      "Linear A"
+    ],
+    "correct_answer": "Cuneiform",
+    "explanation": "Developed around 3200 BCE."
+  },
+  {
+    "id": "f00cfc3e-2bdd-4431-8e45-27af00c63988",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Which element has the highest electron affinity?",
+    "options": [
+      "Chlorine",
+      "Fluorine",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "correct_answer": "Chlorine",
+    "explanation": "349 kJ/mol electron affinity."
+  },
+  {
+    "id": "fe8a8db3-24ef-4446-a87b-77be88b7fa35",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What color is grass?",
+    "options": [
+      "Green",
+      "Blue",
+      "Red",
+      "Yellow"
+    ],
+    "correct_answer": "Green",
+    "explanation": "Grass is typically green due to chlorophyll."
+  },
+  {
+    "id": "2ef5cf0f-2178-4cba-b550-7d8e4b764a92",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the smallest bone in the human body?",
+    "options": [
+      "Stapes",
+      "Femur",
+      "Radius",
+      "Tibia"
+    ],
+    "correct_answer": "Stapes",
+    "explanation": "The stapes is in the middle ear."
+  },
+  {
+    "id": "06f3bf22-941a-4890-b277-eed7444ba853",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the most expensive spice by weight?",
+    "options": [
+      "Saffron",
+      "Vanilla",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "correct_answer": "Saffron",
+    "explanation": "Can cost up to $11,000 per pound."
+  },
+  {
+    "id": "a222f7f7-a259-4f1e-a8ed-8cf59f392a30",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What do fish use to breathe?",
+    "options": [
+      "Gills",
+      "Lungs",
+      "Nose",
+      "Mouth"
+    ],
+    "correct_answer": "Gills",
+    "explanation": "Fish breathe using gills."
+  },
+  {
+    "id": "577a465d-25b0-48c7-814c-d18ddede2659",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What is the main ingredient in bread?",
+    "options": [
+      "Flour",
+      "Sugar",
+      "Salt",
+      "Butter"
+    ],
+    "correct_answer": "Flour",
+    "explanation": "Flour is the main ingredient in bread."
+  },
+  {
+    "id": "20e4a2fd-8816-4364-befe-04a21bd8fc71",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Who invented the light bulb?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Benjamin Franklin"
+    ],
+    "correct_answer": "Thomas Edison",
+    "explanation": "Edison patented it in 1879."
+  },
+  {
+    "id": "e48187e4-81ea-4b06-bd02-fc6de4ce658c",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What is the oldest known living thing on Earth?",
+    "options": [
+      "Pando",
+      "Great Basin Bristlecone",
+      "Antarctic Glass Sponge",
+      "Posidonia"
+    ],
+    "correct_answer": "Pando",
+    "explanation": "Clone colony 80,000 years old."
+  },
+  {
+    "id": "500d3d6c-f851-4438-9cfe-62c67372be60",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Which element has the symbol 'Fe'?",
+    "options": [
+      "Iron",
+      "Silver",
+      "Gold",
+      "Copper"
+    ],
+    "correct_answer": "Iron",
+    "explanation": "Fe comes from the Latin word Ferrum."
+  },
+  {
+    "id": "65e52b9c-4d7a-4033-b6f7-7a29b1789449",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Who first described the uncertainty principle?",
+    "options": [
+      "Heisenberg",
+      "Bohr",
+      "Schrödinger",
+      "Planck"
+    ],
+    "correct_answer": "Heisenberg",
+    "explanation": "Published in 1927."
+  },
+  {
+    "id": "d7dafbc3-5436-4161-a310-130b04bb32ed",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "Which element was the last naturally occurring one to be discovered?",
+    "options": [
+      "Francium",
+      "Uranium",
+      "Plutonium",
+      "Radium"
+    ],
+    "correct_answer": "Francium",
+    "explanation": "Discovered by Marguerite Perey in 1939."
+  },
+  {
+    "id": "08909a5a-cf11-432f-9609-0c999f4485f8",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the oldest known living thing on Earth?",
+    "options": [
+      "Pando",
+      "Great Basin Bristlecone",
+      "Antarctic Glass Sponge",
+      "Posidonia"
+    ],
+    "correct_answer": "Pando",
+    "explanation": "Clone colony 80,000 years old."
+  },
+  {
+    "id": "8b3efa95-f48a-4a28-ba22-85130a0e8008",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "Who first synthesized diamondoids?",
+    "options": [
+      "Vladimir Prelog",
+      "Robert Woodward",
+      "Leopold Ruzicka",
+      "Emil Fischer"
+    ],
+    "correct_answer": "Vladimir Prelog",
+    "explanation": "Synthesized in 1941."
+  },
+  {
+    "id": "f9a5196e-b1f1-442a-8e5c-3c4afb3e2e47",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Which mountain range is the longest in the world?",
+    "options": [
+      "Andes",
+      "Himalayas",
+      "Rockies",
+      "Alps"
+    ],
+    "correct_answer": "Andes",
+    "explanation": "The Andes are about 7,000 km long."
+  },
+  {
+    "id": "813996fb-b1ef-43ae-9398-dda7efbb53e8",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "How many primary colors are there?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "3",
+    "explanation": "There are three primary colors."
+  },
+  {
+    "id": "a214a6af-795c-436c-97f5-921afb34b331",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "Which is the smallest planet in our solar system?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correct_answer": "Mercury",
+    "explanation": "Mercury is the smallest planet."
+  },
+  {
+    "id": "ca9ee744-ba0f-4f2e-ad5d-092043ffcf14",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "Which particle carries the strong nuclear force?",
+    "options": [
+      "Gluon",
+      "Photon",
+      "W Boson",
+      "Z Boson"
+    ],
+    "correct_answer": "Gluon",
+    "explanation": "Binds quarks together."
+  },
+  {
+    "id": "b44c149b-1775-46f7-aeba-36768f4c9931",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "Which particle has a positive charge and is found in the nucleus?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Positron"
+    ],
+    "correct_answer": "Proton",
+    "explanation": "Protons have a charge of +1."
+  },
+  {
+    "id": "1abdaf12-5faf-4874-8614-917f7995c89f",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "Which enzyme repairs DNA?",
+    "options": [
+      "DNA Polymerase",
+      "RNA Polymerase",
+      "Helicase",
+      "Ligase"
+    ],
+    "correct_answer": "DNA Polymerase",
+    "explanation": "Fixes damaged DNA strands."
+  },
+  {
+    "id": "1cdd425e-3304-42c1-ac78-02ac5ae99576",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "Which element was the last naturally occurring one to be discovered?",
+    "options": [
+      "Francium",
+      "Uranium",
+      "Plutonium",
+      "Radium"
+    ],
+    "correct_answer": "Francium",
+    "explanation": "Discovered by Marguerite Perey in 1939."
+  },
+  {
+    "id": "920c82d5-adaf-4fc4-9afe-4bb358fe65ed",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which enzyme repairs DNA?",
+    "options": [
+      "DNA Polymerase",
+      "RNA Polymerase",
+      "Helicase",
+      "Ligase"
+    ],
+    "correct_answer": "DNA Polymerase",
+    "explanation": "Fixes damaged DNA strands."
+  },
+  {
+    "id": "0acd4a72-48cc-4247-8b5b-7a49ce0801bb",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the smallest known prime number that is over 1000 digits long?",
+    "options": [
+      "M2203",
+      "M1279",
+      "M521",
+      "M607"
+    ],
+    "correct_answer": "M2203",
+    "explanation": "Mersenne prime discovered in 1952."
+  },
+  {
+    "id": "a3a8ae30-a65c-4467-af28-d6de32f082aa",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which ancient city is considered the oldest continuously inhabited one?",
+    "options": [
+      "Damascus",
+      "Jericho",
+      "Athens",
+      "Jerusalem"
+    ],
+    "correct_answer": "Damascus",
+    "explanation": "Inhabited since 11,000 BCE."
+  },
+  {
+    "id": "c32cb189-05cb-4774-998b-d26bdcd7487a",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the name of the longest known cave system on Earth?",
+    "options": [
+      "Mammoth Cave",
+      "Son Doong",
+      "Jewel Cave",
+      "Sistema Sac Actun"
+    ],
+    "correct_answer": "Mammoth Cave",
+    "explanation": "Over 400 miles mapped in Kentucky."
+  },
+  {
+    "id": "ff120bc4-41f0-49be-b59c-d314eaeb8b76",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What is the speed of light?",
+    "options": [
+      "300,000 km/s",
+      "200,000 km/s",
+      "400,000 km/s",
+      "500,000 km/s"
+    ],
+    "correct_answer": "300,000 km/s",
+    "explanation": "Light travels at 300,000 kilometers per second."
+  },
+  {
+    "id": "3e81c87f-1a53-4a1b-8dd5-0a4a4aee47b3",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What is the capital of Australia?",
+    "options": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "correct_answer": "Canberra",
+    "explanation": "Canberra is Australia's capital city."
+  },
+  {
+    "id": "a37f3df0-0c34-4180-a7e3-246c29be8aab",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "What is the capital of France?",
+    "options": [
+      "Paris",
+      "Berlin",
+      "Rome",
+      "Madrid"
+    ],
+    "correct_answer": "Paris",
+    "explanation": "Paris is the capital of France."
+  },
+  {
+    "id": "420158b9-83b5-457f-92ef-e69970c4a426",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Which instrument has 88 keys?",
+    "options": [
+      "Piano",
+      "Organ",
+      "Harpsichord",
+      "Synthesizer"
+    ],
+    "correct_answer": "Piano",
+    "explanation": "A standard piano has 88 keys."
+  },
+  {
+    "id": "2d527682-ae8d-49b7-b2f3-8652bef47710",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "Who proved that the Earth revolves around the Sun?",
+    "options": [
+      "Copernicus",
+      "Galileo",
+      "Kepler",
+      "Newton"
+    ],
+    "correct_answer": "Copernicus",
+    "explanation": "Published his theory in 1543."
+  },
+  {
+    "id": "7585ac4b-07e4-4dd7-a3eb-cf099436e01d",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the capital of Canada?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "correct_answer": "Ottawa",
+    "explanation": "Ottawa is the capital of Canada."
+  },
+  {
+    "id": "68d785da-2e5d-4164-96a0-195594496b38",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Which country invented chess?",
+    "options": [
+      "India",
+      "China",
+      "Persia",
+      "Russia"
+    ],
+    "correct_answer": "India",
+    "explanation": "Originated in India around 600 AD."
+  },
+  {
+    "id": "7e4b637d-1ede-4a5e-970e-7aa51298d8bd",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which country invented chess?",
+    "options": [
+      "India",
+      "China",
+      "Persia",
+      "Russia"
+    ],
+    "correct_answer": "India",
+    "explanation": "Originated in India around 600 AD."
+  },
+  {
+    "id": "0fb756ff-727c-4295-9442-0a39bf3dfbca",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "Who composed the Fifth Symphony?",
+    "options": [
+      "Beethoven",
+      "Mozart",
+      "Bach",
+      "Tchaikovsky"
+    ],
+    "correct_answer": "Beethoven",
+    "explanation": "Beethoven composed it between 1804 and 1808."
+  },
+  {
+    "id": "1befac47-99d0-4c6e-9310-ec6971dd513f",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "Which element has the highest melting point?",
+    "options": [
+      "Tungsten",
+      "Carbon",
+      "Titanium",
+      "Platinum"
+    ],
+    "correct_answer": "Tungsten",
+    "explanation": "Melts at 3,422°C (6,192°F)."
+  },
+  {
+    "id": "5aa03db5-29be-41ca-80d0-092ddd5e0331",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "What language has the most native speakers?",
+    "options": [
+      "English",
+      "Mandarin",
+      "Spanish",
+      "Hindi"
+    ],
+    "correct_answer": "Mandarin",
+    "explanation": "Mandarin Chinese has the most native speakers."
+  },
+  {
+    "id": "8242effc-9f81-484c-8402-9ccc7962f79c",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "How many zeros are in one hundred?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct_answer": "2",
+    "explanation": "The number 100 has two zeros."
+  },
+  {
+    "id": "50b8bd4c-5495-4338-92a4-8b22d411fc59",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What is the most common blood type?",
+    "options": [
+      "O+",
+      "A+",
+      "B+",
+      "AB+"
+    ],
+    "correct_answer": "O+",
+    "explanation": "About 38% of people have O+ blood."
+  },
+  {
+    "id": "386c38d8-bd27-4f4d-ba81-50baccf9f1e3",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the most complicated known organ in the universe?",
+    "options": [
+      "Human Brain",
+      "Dolphin Brain",
+      "Quantum Computer",
+      "Supercomputer"
+    ],
+    "correct_answer": "Human Brain",
+    "explanation": "Contains 86 billion neurons."
+  },
+  {
+    "id": "eed3aae7-5c0d-487d-ac8f-cb84a32a7000",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the primary color of a banana?",
+    "options": [
+      "Yellow",
+      "Green",
+      "Brown",
+      "Red"
+    ],
+    "correct_answer": "Yellow",
+    "explanation": "Ripe bananas are typically yellow."
+  },
+  {
+    "id": "7624e9dd-76b8-4097-afca-5553377c7087",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "Which is the hottest planet in our solar system?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus has the hottest surface temperature due to its thick atmosphere."
+  },
+  {
+    "id": "c6d2f9a6-c395-4932-93bb-20509bd6feb0",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What are baby cats called?",
+    "options": [
+      "Kittens",
+      "Puppies",
+      "Cubs",
+      "Chicks"
+    ],
+    "correct_answer": "Kittens",
+    "explanation": "Baby cats are called kittens."
+  },
+  {
+    "id": "0bcb53b4-970d-4072-ab96-e4b81496fc98",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "Which season comes after winter?",
+    "options": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Autumn"
+    ],
+    "correct_answer": "Spring",
+    "explanation": "Spring follows winter in the seasonal cycle."
+  },
+  {
+    "id": "ea9565e2-c9a7-4e32-bb7e-07db0178a705",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "How many sides does a triangle have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "3",
+    "explanation": "A triangle has three sides."
+  },
+  {
+    "id": "c5e07ec4-9333-4878-9a9b-635dd63104b3",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "7ec487f7-41e3-4bba-8854-b58313d51dfb",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Cu"
+    ],
+    "correct_answer": "Au",
+    "explanation": "Au comes from the Latin word Aurum."
+  },
+  {
+    "id": "13240971-03d9-4d4e-b718-9440bf898437",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "How many days are in a week?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_answer": "7",
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "cee3a47f-9cfe-4c9c-a717-f09f1cc60408",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Who discovered nuclear fission?",
+    "options": [
+      "Otto Hahn",
+      "Marie Curie",
+      "Enrico Fermi",
+      "Ernest Rutherford"
+    ],
+    "correct_answer": "Otto Hahn",
+    "explanation": "Discovered in 1938."
+  },
+  {
+    "id": "1b999912-91b3-485d-8469-0467a9d2f943",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Who discovered the neutron?",
+    "options": [
+      "James Chadwick",
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "Marie Curie"
+    ],
+    "correct_answer": "James Chadwick",
+    "explanation": "Discovered in 1932."
+  },
+  {
+    "id": "63adf80c-f6ca-4aaa-87ce-d74e78934d1a",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which ancient city is considered the oldest continuously inhabited one?",
+    "options": [
+      "Damascus",
+      "Jericho",
+      "Athens",
+      "Jerusalem"
+    ],
+    "correct_answer": "Damascus",
+    "explanation": "Inhabited since 11,000 BCE."
+  },
+  {
+    "id": "2a7474f6-cb59-4c25-a3b4-37063032362e",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "What is the capital of Brazil?",
+    "options": [
+      "Brasilia",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correct_answer": "Brasilia",
+    "explanation": "Brasilia became the capital in 1960."
+  },
+  {
+    "id": "5b392b35-aa83-4a8a-922b-496853843c7d",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the oldest known living thing on Earth?",
+    "options": [
+      "Pando",
+      "Great Basin Bristlecone",
+      "Antarctic Glass Sponge",
+      "Posidonia"
+    ],
+    "correct_answer": "Pando",
+    "explanation": "Clone colony 80,000 years old."
+  },
+  {
+    "id": "03ec33f3-42be-44fd-8f21-d7dd531fe362",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which civilization first used the concept of zero in mathematics?",
+    "options": [
+      "Babylonians",
+      "Greeks",
+      "Romans",
+      "Egyptians"
+    ],
+    "correct_answer": "Babylonians",
+    "explanation": "Used as a placeholder in 300 BC."
+  },
+  {
+    "id": "94a11aab-0136-4557-9fb5-faece1a0f08c",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the closest planet to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correct_answer": "Mercury",
+    "explanation": "Mercury is the first planet from the Sun."
+  },
+  {
+    "id": "fc51450b-a07e-4882-8b87-95b52990623a",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Which country invented gunpowder?",
+    "options": [
+      "China",
+      "Japan",
+      "Korea",
+      "Mongolia"
+    ],
+    "correct_answer": "China",
+    "explanation": "It was invented in 9th century China."
+  },
+  {
+    "id": "73ff4410-a112-49e4-bdbf-14d3fc1ffaa2",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "Which particle has a positive charge and is found in the nucleus?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Positron"
+    ],
+    "correct_answer": "Proton",
+    "explanation": "Protons have a charge of +1."
+  },
+  {
+    "id": "39817c45-2eca-4fab-88db-e581328e6b0c",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "Which ancient wonder was actually a lighthouse?",
+    "options": [
+      "Pharos",
+      "Colossus",
+      "Mausoleum",
+      "Gardens"
+    ],
+    "correct_answer": "Pharos",
+    "explanation": "The Lighthouse of Alexandria."
+  },
+  {
+    "id": "8530d5e0-d182-4810-958d-92b2cbca6cc1",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "What is the capital of Russia?",
+    "options": [
+      "Moscow",
+      "St. Petersburg",
+      "Kiev",
+      "Minsk"
+    ],
+    "correct_answer": "Moscow",
+    "explanation": "Moscow is Russia's capital and largest city."
+  },
+  {
+    "id": "a4abcbdf-197a-4205-85c0-009f2a2ce6f2",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What is the opposite of down?",
+    "options": [
+      "Up",
+      "Left",
+      "Right",
+      "Forward"
+    ],
+    "correct_answer": "Up",
+    "explanation": "Up is the opposite of down."
+  },
+  {
+    "id": "0e1f4125-c1e3-41d4-831e-eb2b51298cab",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the most expensive spice by weight?",
+    "options": [
+      "Saffron",
+      "Vanilla",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "correct_answer": "Saffron",
+    "explanation": "Can cost up to $11,000 per pound."
+  },
+  {
+    "id": "66798839-77e6-41f8-94a1-54e3c81b5b4b",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What is the capital of Brazil?",
+    "options": [
+      "Brasilia",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correct_answer": "Brasilia",
+    "explanation": "Brasilia became the capital in 1960."
+  },
+  {
+    "id": "8d71de7c-91fe-4856-8ee1-57343526d0ba",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "Which month comes after December?",
+    "options": [
+      "January",
+      "February",
+      "March",
+      "April"
+    ],
+    "correct_answer": "January",
+    "explanation": "January is the first month of the year."
+  },
+  {
+    "id": "3221552c-fdcb-485f-b922-84e88943853e",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Water",
+      "Sunlight",
+      "Soil"
+    ],
+    "correct_answer": "Chlorophyll",
+    "explanation": "Chlorophyll makes plants appear green."
+  },
+  {
+    "id": "702baf66-1b7b-4e88-85d1-0adbcfa57a9d",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What is the shape of a stop sign?",
+    "options": [
+      "Octagon",
+      "Square",
+      "Circle",
+      "Triangle"
+    ],
+    "correct_answer": "Octagon",
+    "explanation": "Stop signs have 8 sides."
+  },
+  {
+    "id": "6c14d469-fd63-474e-94e6-94425c5214b9",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the most efficient known enzyme?",
+    "options": [
+      "Catalase",
+      "Carbonic Anhydrase",
+      "ATP Synthase",
+      "DNA Polymerase"
+    ],
+    "correct_answer": "Catalase",
+    "explanation": "Processes millions per second."
+  },
+  {
+    "id": "53e47e13-bcdf-474c-8e58-a64ac91d1bfa",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the fastest-spinning known pulsar?",
+    "options": [
+      "PSR J1748-2446ad",
+      "Crab Pulsar",
+      "Vela Pulsar",
+      "PSR B1257+12"
+    ],
+    "correct_answer": "PSR J1748-2446ad",
+    "explanation": "Spins 716 times per second."
+  },
+  {
+    "id": "8b0c0c28-c40a-4248-b7ec-28b73d0fc667",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the capital of Iceland?",
+    "options": [
+      "Reykjavik",
+      "Helsinki",
+      "Oslo",
+      "Copenhagen"
+    ],
+    "correct_answer": "Reykjavik",
+    "explanation": "Reykjavik is the capital and largest city of Iceland."
+  },
+  {
+    "id": "0c12a7c3-9465-464f-a9d0-50cc92af4fce",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the largest organ in the human body?",
+    "options": [
+      "Skin",
+      "Heart",
+      "Liver",
+      "Brain"
+    ],
+    "correct_answer": "Skin",
+    "explanation": "The skin is the largest organ by surface area."
+  },
+  {
+    "id": "90a14e10-3262-4087-86e8-32fd1f99e272",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "Which mountain range is the longest in the world?",
+    "options": [
+      "Andes",
+      "Himalayas",
+      "Rockies",
+      "Alps"
+    ],
+    "correct_answer": "Andes",
+    "explanation": "The Andes are about 7,000 km long."
+  },
+  {
+    "id": "5ca8b5c4-6b83-4618-926b-9f9cb9712e7a",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What is the longest river in the world?",
+    "options": [
+      "Nile",
+      "Amazon",
+      "Mississippi",
+      "Yangtze"
+    ],
+    "correct_answer": "Nile",
+    "explanation": "The Nile River is 6,650 km long."
+  },
+  {
+    "id": "1cd60736-3304-49f5-b902-0212c7946310",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the most common blood type?",
+    "options": [
+      "O+",
+      "A+",
+      "B+",
+      "AB+"
+    ],
+    "correct_answer": "O+",
+    "explanation": "About 38% of people have O+ blood."
+  },
+  {
+    "id": "60d90ca2-03fd-459d-a66e-7cf35ff22447",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "Who discovered penicillin?",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Joseph Lister"
+    ],
+    "correct_answer": "Alexander Fleming",
+    "explanation": "Fleming discovered it in 1928."
+  },
+  {
+    "id": "cb7a9f6c-c0aa-4d2f-9563-253dc2e8c652",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "Which particle was the last to be discovered in the Standard Model?",
+    "options": [
+      "Higgs Boson",
+      "Top Quark",
+      "Tau Neutrino",
+      "Z Boson"
+    ],
+    "correct_answer": "Higgs Boson",
+    "explanation": "Discovered in 2012 at CERN."
+  },
+  {
+    "id": "482a2286-abbd-4d95-8b2b-848ffd91c2a7",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the largest known prime number?",
+    "options": [
+      "M82589933",
+      "M77232917",
+      "M74207281",
+      "M57885161"
+    ],
+    "correct_answer": "M82589933",
+    "explanation": "Discovered December 21, 2018."
+  },
+  {
+    "id": "77a8c947-a274-40ec-9115-270cf05a6bbe",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What is the largest continent?",
+    "options": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "America"
+    ],
+    "correct_answer": "Asia",
+    "explanation": "Asia is Earth's largest continent."
+  },
+  {
+    "id": "d11215d4-232a-4460-9447-ee47154b72ce",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the most common blood type?",
+    "options": [
+      "O+",
+      "A+",
+      "B+",
+      "AB+"
+    ],
+    "correct_answer": "O+",
+    "explanation": "About 38% of people have O+ blood."
+  },
+  {
+    "id": "5af0b14f-1b46-439f-9aad-297aa44d4bc6",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What is the primary color of a banana?",
+    "options": [
+      "Yellow",
+      "Green",
+      "Brown",
+      "Red"
+    ],
+    "correct_answer": "Yellow",
+    "explanation": "Ripe bananas are typically yellow."
+  },
+  {
+    "id": "45a4d905-91e4-4616-9e29-db861b5a5ad7",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What is the smallest known virus?",
+    "options": [
+      "Porcine Circovirus",
+      "Bacteriophage",
+      "Poliovirus",
+      "Rhinovirus"
+    ],
+    "correct_answer": "Porcine Circovirus",
+    "explanation": "Only 17 nanometers."
+  },
+  {
+    "id": "5887dbde-34dc-4475-b07b-64e861ee8d28",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the most spoken language in the world?",
+    "options": [
+      "Mandarin",
+      "English",
+      "Spanish",
+      "Hindi"
+    ],
+    "correct_answer": "Mandarin",
+    "explanation": "Mandarin has the most native speakers."
+  },
+  {
+    "id": "7656f83a-aa6d-4b7d-9a95-0c6239a089db",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Which molecule is responsible for protein synthesis?",
+    "options": [
+      "Ribosome",
+      "DNA",
+      "tRNA",
+      "mRNA"
+    ],
+    "correct_answer": "Ribosome",
+    "explanation": "Translates mRNA to proteins."
+  },
+  {
+    "id": "a8199078-335e-4f4b-87f1-8e46479abb29",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What is the main color of the sky on a clear day?",
+    "options": [
+      "Blue",
+      "Gray",
+      "White",
+      "Green"
+    ],
+    "correct_answer": "Blue",
+    "explanation": "The sky appears blue on clear days."
+  },
+  {
+    "id": "42c4e742-c926-414f-a78c-e4ab75eb19ff",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What color do you get when you mix red and blue?",
+    "options": [
+      "Purple",
+      "Green",
+      "Orange",
+      "Brown"
+    ],
+    "correct_answer": "Purple",
+    "explanation": "Red and blue make purple."
+  },
+  {
+    "id": "478ffa2a-fa8a-4e96-b5d4-eac9625aab4a",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "Who was the first person to walk on the moon?",
+    "options": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "John Glenn"
+    ],
+    "correct_answer": "Neil Armstrong",
+    "explanation": "This happened on July 20, 1969."
+  },
+  {
+    "id": "cec647fb-3be0-452a-956b-86ef727dba1b",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What is the opposite of night?",
+    "options": [
+      "Day",
+      "Evening",
+      "Morning",
+      "Noon"
+    ],
+    "correct_answer": "Day",
+    "explanation": "Day is the opposite of night."
+  },
+  {
+    "id": "0970c325-627c-4a9d-8289-f7a424df056f",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What are baby cats called?",
+    "options": [
+      "Kittens",
+      "Puppies",
+      "Cubs",
+      "Chicks"
+    ],
+    "correct_answer": "Kittens",
+    "explanation": "Baby cats are called kittens."
+  },
+  {
+    "id": "658c9f36-5507-4570-b25a-d57981aea2bc",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the largest known prime number?",
+    "options": [
+      "M82589933",
+      "M77232917",
+      "M74207281",
+      "M57885161"
+    ],
+    "correct_answer": "M82589933",
+    "explanation": "Discovered December 21, 2018."
+  },
+  {
+    "id": "30921c90-b141-438b-b9d8-84a3f6cac6e9",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "Which particle was the last to be discovered in the Standard Model?",
+    "options": [
+      "Higgs Boson",
+      "Top Quark",
+      "Tau Neutrino",
+      "Z Boson"
+    ],
+    "correct_answer": "Higgs Boson",
+    "explanation": "Discovered in 2012 at CERN."
+  },
+  {
+    "id": "46904c0e-66d7-47c2-a38e-49d6c964e6fa",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which ancient wonder was actually a lighthouse?",
+    "options": [
+      "Pharos",
+      "Colossus",
+      "Mausoleum",
+      "Gardens"
+    ],
+    "correct_answer": "Pharos",
+    "explanation": "The Lighthouse of Alexandria."
+  },
+  {
+    "id": "566423cb-d2b7-47fd-a3c9-61cde9020e73",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Water",
+      "Sunlight",
+      "Soil"
+    ],
+    "correct_answer": "Chlorophyll",
+    "explanation": "Chlorophyll makes plants appear green."
+  },
+  {
+    "id": "063c0a52-8dc3-4fdf-8363-13898bc54411",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which civilization first used steel?",
+    "options": [
+      "Hittites",
+      "Chinese",
+      "Indians",
+      "Persians"
+    ],
+    "correct_answer": "Hittites",
+    "explanation": "Around 1400 BCE."
+  },
+  {
+    "id": "1a4d8c3d-f98a-41ef-98d9-4d219e852992",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "Which meal is eaten in the morning?",
+    "options": [
+      "Breakfast",
+      "Lunch",
+      "Dinner",
+      "Snack"
+    ],
+    "correct_answer": "Breakfast",
+    "explanation": "Breakfast is the first meal of the day."
+  },
+  {
+    "id": "d40c4fe4-da8c-43af-acb2-86b7a122eb9f",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "What is the most accurate measurement device ever made?",
+    "options": [
+      "LIGO",
+      "Atomic Clock",
+      "Mass Spectrometer",
+      "Electron Microscope"
+    ],
+    "correct_answer": "LIGO",
+    "explanation": "Can detect 10^-19 meter changes."
+  },
+  {
+    "id": "4d4c75f2-037b-4d8b-8650-0f21ed965e36",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What color is a banana's peel before it's ripe?",
+    "options": [
+      "Green",
+      "Yellow",
+      "Brown",
+      "Red"
+    ],
+    "correct_answer": "Green",
+    "explanation": "Unripe bananas have green peels."
+  },
+  {
+    "id": "3c258819-cd16-4a25-a7ab-ca8ebad1dc78",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What color is grass?",
+    "options": [
+      "Green",
+      "Blue",
+      "Red",
+      "Yellow"
+    ],
+    "correct_answer": "Green",
+    "explanation": "Grass is typically green due to chlorophyll."
+  },
+  {
+    "id": "1a0beae3-5f7a-4526-8813-dc51fb5e2194",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Who discovered the neutron?",
+    "options": [
+      "James Chadwick",
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "Marie Curie"
+    ],
+    "correct_answer": "James Chadwick",
+    "explanation": "Discovered in 1932."
+  },
+  {
+    "id": "e52eee3e-3a2b-436b-a4ed-6fe4a03e3cf3",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the most precise atomic clock?",
+    "options": [
+      "Strontium Clock",
+      "Cesium Clock",
+      "Hydrogen Maser",
+      "Optical Lattice"
+    ],
+    "correct_answer": "Strontium Clock",
+    "explanation": "Accurate to 10^-19 seconds."
+  },
+  {
+    "id": "f12b3c63-7757-48c2-beb3-90662c56c5b2",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the hardest natural substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Steel"
+    ],
+    "correct_answer": "Diamond",
+    "explanation": "Diamond is the hardest natural material."
+  },
+  {
+    "id": "8394ee55-bd58-43c8-8fe6-28a7f702a0f6",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "Which way does the sun set?",
+    "options": [
+      "West",
+      "East",
+      "North",
+      "South"
+    ],
+    "correct_answer": "West",
+    "explanation": "The sun sets in the west."
+  },
+  {
+    "id": "17defea2-03a5-4dc9-957c-f7281dff19d3",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Which country invented chess?",
+    "options": [
+      "India",
+      "China",
+      "Persia",
+      "Russia"
+    ],
+    "correct_answer": "India",
+    "explanation": "Originated in India around 600 AD."
+  },
+  {
+    "id": "d11b7cbc-256a-4a72-8b69-ba2a5067b35a",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the smallest known prime number that is over 1000 digits long?",
+    "options": [
+      "M2203",
+      "M1279",
+      "M521",
+      "M607"
+    ],
+    "correct_answer": "M2203",
+    "explanation": "Mersenne prime discovered in 1952."
+  },
+  {
+    "id": "4b64c799-6a12-4f7c-a200-fa6db07fac9f",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the capital of Iceland?",
+    "options": [
+      "Reykjavik",
+      "Helsinki",
+      "Oslo",
+      "Copenhagen"
+    ],
+    "correct_answer": "Reykjavik",
+    "explanation": "Reykjavik is the capital and largest city of Iceland."
+  },
+  {
+    "id": "43ee4454-f256-4505-ba7f-8459b110fd2b",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "What is the most common blood type?",
+    "options": [
+      "O+",
+      "A+",
+      "B+",
+      "AB+"
+    ],
+    "correct_answer": "O+",
+    "explanation": "About 38% of people have O+ blood."
+  },
+  {
+    "id": "541be684-b38b-479a-8d45-7ac6352d53d7",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "Who wrote 'Romeo and Juliet'?",
+    "options": [
+      "Shakespeare",
+      "Charles Dickens",
+      "Hemingway",
+      "Jane Austen"
+    ],
+    "correct_answer": "Shakespeare",
+    "explanation": "It was written by William Shakespeare."
+  },
+  {
+    "id": "1c0b936c-e348-4237-ab4e-0d9323bc3d35",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "Which animal has black and white stripes?",
+    "options": [
+      "Zebra",
+      "Lion",
+      "Giraffe",
+      "Elephant"
+    ],
+    "correct_answer": "Zebra",
+    "explanation": "Zebras have distinctive black and white stripes."
+  },
+  {
+    "id": "21c82827-27ff-4f2c-9c99-c1d7d3401e06",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "What is the opposite of hot?",
+    "options": [
+      "Cold",
+      "Warm",
+      "Cool",
+      "Mild"
+    ],
+    "correct_answer": "Cold",
+    "explanation": "Cold is the opposite of hot on the temperature scale."
+  },
+  {
+    "id": "0b915bec-3478-4410-950c-aaeefbbd28a5",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Who developed the first quantum computer?",
+    "options": [
+      "IBM",
+      "Google",
+      "D-Wave",
+      "Microsoft"
+    ],
+    "correct_answer": "D-Wave",
+    "explanation": "First commercial quantum computer."
+  },
+  {
+    "id": "601cda24-20fc-433d-b538-1a0eb5fda05f",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which animal is known as the king of the jungle?",
+    "options": [
+      "Lion",
+      "Tiger",
+      "Elephant",
+      "Giraffe"
+    ],
+    "correct_answer": "Lion",
+    "explanation": "Lions are often called kings of the jungle."
+  },
+  {
+    "id": "f9f88e3f-6551-4b4e-9bf5-c1bb96dbb856",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which is the hottest planet in our solar system?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus has the hottest surface temperature due to its thick atmosphere."
+  },
+  {
+    "id": "6a2ad49b-e713-47a6-bd0f-1af37cf53ac1",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "Which sense do you use to smell things?",
+    "options": [
+      "Nose",
+      "Eyes",
+      "Ears",
+      "Tongue"
+    ],
+    "correct_answer": "Nose",
+    "explanation": "The nose is used for smelling."
+  },
+  {
+    "id": "82b94ba0-46c0-40a9-b5b5-6fb2864a3105",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "How many sides does a triangle have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "3",
+    "explanation": "A triangle has three sides."
+  },
+  {
+    "id": "9b2a5ab7-7e5e-4686-ad6b-79723bb6f5c4",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which enzyme repairs DNA?",
+    "options": [
+      "DNA Polymerase",
+      "RNA Polymerase",
+      "Helicase",
+      "Ligase"
+    ],
+    "correct_answer": "DNA Polymerase",
+    "explanation": "Fixes damaged DNA strands."
+  },
+  {
+    "id": "76bb8f9f-6fad-4697-be31-8ef301fcbb27",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "Which civilization first used the concept of zero in mathematics?",
+    "options": [
+      "Babylonians",
+      "Greeks",
+      "Romans",
+      "Egyptians"
+    ],
+    "correct_answer": "Babylonians",
+    "explanation": "Used as a placeholder in 300 BC."
+  },
+  {
+    "id": "18cdd5cd-0609-4456-a16c-a03d408bba8c",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Who first described the uncertainty principle?",
+    "options": [
+      "Heisenberg",
+      "Bohr",
+      "Schrödinger",
+      "Planck"
+    ],
+    "correct_answer": "Heisenberg",
+    "explanation": "Published in 1927."
+  },
+  {
+    "id": "b65c8cca-bcd9-4bcd-94df-afaca69b2b56",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "Which meal is eaten in the morning?",
+    "options": [
+      "Breakfast",
+      "Lunch",
+      "Dinner",
+      "Snack"
+    ],
+    "correct_answer": "Breakfast",
+    "explanation": "Breakfast is the first meal of the day."
+  },
+  {
+    "id": "2ccbd5c1-5182-4143-8bde-2406a8958409",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the strongest known magnetic field in the universe?",
+    "options": [
+      "Magnetar",
+      "Pulsar",
+      "Black Hole",
+      "Neutron Star"
+    ],
+    "correct_answer": "Magnetar",
+    "explanation": "Fields up to 10^15 Gauss."
+  },
+  {
+    "id": "3000cd04-713e-45b1-afa5-afd2d0c2a93d",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What year did World War II end?",
+    "options": [
+      "1940",
+      "1942",
+      "1945",
+      "1948"
+    ],
+    "correct_answer": "1945",
+    "explanation": "World War II ended in 1945."
+  },
+  {
+    "id": "3b0596a0-e294-4148-a945-8a378f670e9b",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "Who developed the first quantum computer?",
+    "options": [
+      "IBM",
+      "Google",
+      "D-Wave",
+      "Microsoft"
+    ],
+    "correct_answer": "D-Wave",
+    "explanation": "First commercial quantum computer."
+  },
+  {
+    "id": "910c9361-8898-41b2-a95c-c71628d32ba1",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Which mountain range is the longest in the world?",
+    "options": [
+      "Andes",
+      "Himalayas",
+      "Rockies",
+      "Alps"
+    ],
+    "correct_answer": "Andes",
+    "explanation": "The Andes are about 7,000 km long."
+  },
+  {
+    "id": "494f6686-577b-47b0-8721-8b6e8cc48deb",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What color is grass?",
+    "options": [
+      "Green",
+      "Blue",
+      "Red",
+      "Yellow"
+    ],
+    "correct_answer": "Green",
+    "explanation": "Grass is typically green due to chlorophyll."
+  },
+  {
+    "id": "13e79d66-f6f7-474c-ad8c-4f85a6847f6d",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the fastest way to travel between countries?",
+    "options": [
+      "Airplane",
+      "Car",
+      "Bus",
+      "Boat"
+    ],
+    "correct_answer": "Airplane",
+    "explanation": "Airplanes are the fastest mode of international travel."
+  },
+  {
+    "id": "e7e4324b-a719-4dea-906e-30f3af301451",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "What is the oldest known living thing on Earth?",
+    "options": [
+      "Pando",
+      "Great Basin Bristlecone",
+      "Antarctic Glass Sponge",
+      "Posidonia"
+    ],
+    "correct_answer": "Pando",
+    "explanation": "Clone colony 80,000 years old."
+  },
+  {
+    "id": "e5fbdf15-ddc6-4c10-b6ab-004f66fb2887",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What is the strongest known magnetic field in the universe?",
+    "options": [
+      "Magnetar",
+      "Pulsar",
+      "Black Hole",
+      "Neutron Star"
+    ],
+    "correct_answer": "Magnetar",
+    "explanation": "Fields up to 10^15 Gauss."
+  },
+  {
+    "id": "5a319370-e059-4918-95d9-661fcc9c7057",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "91c4dbef-40dc-44e5-8fd2-cb34e68df520",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the capital of Iceland?",
+    "options": [
+      "Reykjavik",
+      "Helsinki",
+      "Oslo",
+      "Copenhagen"
+    ],
+    "correct_answer": "Reykjavik",
+    "explanation": "Reykjavik is the capital and largest city of Iceland."
+  },
+  {
+    "id": "bc1ac7cc-acbb-44c1-adf6-a9a1a51e60c1",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the rarest naturally occurring element on Earth?",
+    "options": [
+      "Astatine",
+      "Francium",
+      "Plutonium",
+      "Uranium"
+    ],
+    "correct_answer": "Astatine",
+    "explanation": "Only 28.3 grams exist in Earth's crust."
+  },
+  {
+    "id": "ba9059ab-b6c3-42b9-a39d-cf1957c0fc92",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Who developed quantum mechanics?",
+    "options": [
+      "Heisenberg",
+      "Einstein",
+      "Bohr",
+      "Schrödinger"
+    ],
+    "correct_answer": "Heisenberg",
+    "explanation": "Matrix mechanics in 1925."
+  },
+  {
+    "id": "0fb6ebaf-804b-40b5-bdf4-df9c77116719",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Who painted 'The Starry Night'?",
+    "options": [
+      "Van Gogh",
+      "Monet",
+      "Picasso",
+      "Da Vinci"
+    ],
+    "correct_answer": "Van Gogh",
+    "explanation": "Van Gogh painted it in 1889."
+  },
+  {
+    "id": "175166af-24af-4bda-929f-6810ea09afa2",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the largest species of shark?",
+    "options": [
+      "Whale Shark",
+      "Great White",
+      "Hammerhead",
+      "Tiger Shark"
+    ],
+    "correct_answer": "Whale Shark",
+    "explanation": "Whale sharks can grow up to 40 feet."
+  },
+  {
+    "id": "5c869ffb-fbfa-428b-9089-257c46ba70da",
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What is the most precisely measured physical constant?",
+    "options": [
+      "Rydberg Constant",
+      "Fine Structure",
+      "Planck's Constant",
+      "Speed of Light"
+    ],
+    "correct_answer": "Rydberg Constant",
+    "explanation": "Known to 12 decimal places."
+  },
+  {
+    "id": "1d3f1a62-f00d-4f80-9065-5fb9c29f743a",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the rarest naturally occurring element on Earth?",
+    "options": [
+      "Astatine",
+      "Francium",
+      "Plutonium",
+      "Uranium"
+    ],
+    "correct_answer": "Astatine",
+    "explanation": "Only 28.3 grams exist in Earth's crust."
+  },
+  {
+    "id": "f3b1db71-cfe4-4500-bb4d-27e96ec277be",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which element was the last naturally occurring one to be discovered?",
+    "options": [
+      "Francium",
+      "Uranium",
+      "Plutonium",
+      "Radium"
+    ],
+    "correct_answer": "Francium",
+    "explanation": "Discovered by Marguerite Perey in 1939."
+  },
+  {
+    "id": "5780a4da-5daf-4223-b861-2a29ccd485a3",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "What is the capital of China?",
+    "options": [
+      "Beijing",
+      "Shanghai",
+      "Hong Kong",
+      "Tokyo"
+    ],
+    "correct_answer": "Beijing",
+    "explanation": "Beijing is the capital of China."
+  },
+  {
+    "id": "ca7447d8-1e06-4b89-888d-c75d88107c8a",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "How many days are in a week?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_answer": "7",
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "2a764ade-857c-4e8a-a49f-12acfff2da55",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the most precise atomic clock?",
+    "options": [
+      "Strontium Clock",
+      "Cesium Clock",
+      "Hydrogen Maser",
+      "Optical Lattice"
+    ],
+    "correct_answer": "Strontium Clock",
+    "explanation": "Accurate to 10^-19 seconds."
+  },
+  {
+    "id": "c9234641-c472-4232-a362-2e16f2ab36b7",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "dec6aae4-48e6-4ac4-bf09-dde2f2458c49",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the most complicated known organ in the universe?",
+    "options": [
+      "Human Brain",
+      "Dolphin Brain",
+      "Quantum Computer",
+      "Supercomputer"
+    ],
+    "correct_answer": "Human Brain",
+    "explanation": "Contains 86 billion neurons."
+  },
+  {
+    "id": "7809a846-5daa-4c61-a966-28ebad43f50e",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the capital of Egypt?",
+    "options": [
+      "Cairo",
+      "Alexandria",
+      "Giza",
+      "Luxor"
+    ],
+    "correct_answer": "Cairo",
+    "explanation": "Cairo is the largest city in the Arab world."
+  },
+  {
+    "id": "f17392ec-b047-4557-8bc1-6b42c38ae7c1",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What is the hardest natural material?",
+    "options": [
+      "Diamond",
+      "Gold",
+      "Iron",
+      "Rock"
+    ],
+    "correct_answer": "Diamond",
+    "explanation": "Diamond is the hardest natural substance."
+  },
+  {
+    "id": "86f0f3a7-550a-4d8f-ac4b-40d1cdf02d82",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the smallest known star?",
+    "options": [
+      "EBLM J0555-57Ab",
+      "Proxima Centauri",
+      "TRAPPIST-1",
+      "Barnard's Star"
+    ],
+    "correct_answer": "EBLM J0555-57Ab",
+    "explanation": "Slightly larger than Saturn."
+  },
+  {
+    "id": "18f6fb8e-7fd5-4a91-a90e-9d0d1c18a215",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What are baby cats called?",
+    "options": [
+      "Kittens",
+      "Puppies",
+      "Cubs",
+      "Chicks"
+    ],
+    "correct_answer": "Kittens",
+    "explanation": "Baby cats are called kittens."
+  },
+  {
+    "id": "8ecb4be8-f2ef-43ad-87b5-1c99744b185a",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "Who wrote 'The Great Gatsby'?",
+    "options": [
+      "F. Scott Fitzgerald",
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "Mark Twain"
+    ],
+    "correct_answer": "F. Scott Fitzgerald",
+    "explanation": "Published in 1925."
+  },
+  {
+    "id": "19cdbbba-0304-4e03-a841-f3e5d907d049",
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What is the capital of Japan?",
+    "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "correct_answer": "Tokyo",
+    "explanation": "Tokyo is the capital and largest city of Japan."
+  },
+  {
+    "id": "d048f764-6df0-4b63-a0fc-2e1c334f2bde",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Who first described quantum entanglement?",
+    "options": [
+      "Einstein",
+      "Bohr",
+      "Schrödinger",
+      "Heisenberg"
+    ],
+    "correct_answer": "Einstein",
+    "explanation": "EPR paradox paper in 1935."
+  },
+  {
+    "id": "44b4d503-1679-42c4-bdbe-732d557cd13e",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What is the opposite of night?",
+    "options": [
+      "Day",
+      "Evening",
+      "Morning",
+      "Noon"
+    ],
+    "correct_answer": "Day",
+    "explanation": "Day is the opposite of night."
+  },
+  {
+    "id": "4ebfb5bf-314b-451d-95d5-ade3582d380e",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the most abundant protein in the human body?",
+    "options": [
+      "Collagen",
+      "Keratin",
+      "Hemoglobin",
+      "Myosin"
+    ],
+    "correct_answer": "Collagen",
+    "explanation": "Makes up 30% of body protein."
+  },
+  {
+    "id": "daa3a6d1-b71b-4a2d-bff5-dac83a13a236",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "Which planet is known as the Blue Planet?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Neptune"
+    ],
+    "correct_answer": "Earth",
+    "explanation": "Earth appears blue from space due to its oceans."
+  },
+  {
+    "id": "8da7431d-b0a0-406a-a496-854c792428c6",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the most spoken language in the world?",
+    "options": [
+      "Mandarin",
+      "English",
+      "Spanish",
+      "Hindi"
+    ],
+    "correct_answer": "Mandarin",
+    "explanation": "Mandarin has the most native speakers."
+  },
+  {
+    "id": "d7027a04-5fd1-4174-97e3-bd082dbf3e4c",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the most precise atomic clock?",
+    "options": [
+      "Strontium Clock",
+      "Cesium Clock",
+      "Hydrogen Maser",
+      "Optical Lattice"
+    ],
+    "correct_answer": "Strontium Clock",
+    "explanation": "Accurate to 10^-19 seconds."
+  },
+  {
+    "id": "3a6ccb75-6754-43e2-9a8d-c9c50fe000d0",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "How many sides does a triangle have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "3",
+    "explanation": "A triangle has three sides."
+  },
+  {
+    "id": "78ad8d00-d5e2-46ec-9b3f-e804392b4ea2",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Who discovered the neutron?",
+    "options": [
+      "James Chadwick",
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "Marie Curie"
+    ],
+    "correct_answer": "James Chadwick",
+    "explanation": "Discovered in 1932."
+  },
+  {
+    "id": "d7f1d857-25dc-49fb-8e17-700e31fe2c70",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "What is the fastest way to travel between countries?",
+    "options": [
+      "Airplane",
+      "Car",
+      "Bus",
+      "Boat"
+    ],
+    "correct_answer": "Airplane",
+    "explanation": "Airplanes are the fastest mode of international travel."
+  },
+  {
+    "id": "b15482f1-b361-4779-b2f5-cf77b8010a08",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Who was the first person to walk on the moon?",
+    "options": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "John Glenn"
+    ],
+    "correct_answer": "Neil Armstrong",
+    "explanation": "This happened on July 20, 1969."
+  },
+  {
+    "id": "0145d2cc-1be3-4429-b395-cf71796b5a9b",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "What is the most precisely measured physical constant?",
+    "options": [
+      "Rydberg Constant",
+      "Fine Structure",
+      "Planck's Constant",
+      "Speed of Light"
+    ],
+    "correct_answer": "Rydberg Constant",
+    "explanation": "Known to 12 decimal places."
+  },
+  {
+    "id": "7140d84f-5482-493d-bbc1-7b5a1c12f55d",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Which element is the most abundant in Earth's atmosphere?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon",
+      "Hydrogen"
+    ],
+    "correct_answer": "Nitrogen",
+    "explanation": "Nitrogen makes up 78% of Earth's atmosphere."
+  },
+  {
+    "id": "4c1825e8-7c63-493b-abe9-802c076c6d79",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which civilization first used the concept of zero in mathematics?",
+    "options": [
+      "Babylonians",
+      "Greeks",
+      "Romans",
+      "Egyptians"
+    ],
+    "correct_answer": "Babylonians",
+    "explanation": "Used as a placeholder in 300 BC."
+  },
+  {
+    "id": "63e79787-e6c7-4f52-90da-2ab96e21e99c",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "What is the speed of light?",
+    "options": [
+      "300,000 km/s",
+      "200,000 km/s",
+      "400,000 km/s",
+      "500,000 km/s"
+    ],
+    "correct_answer": "300,000 km/s",
+    "explanation": "Light travels at 300,000 kilometers per second."
+  },
+  {
+    "id": "6b167c4e-2efd-4833-b791-ee32c4df0cc8",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the capital of South Korea?",
+    "options": [
+      "Seoul",
+      "Busan",
+      "Incheon",
+      "Daegu"
+    ],
+    "correct_answer": "Seoul",
+    "explanation": "Seoul is the capital and largest city."
+  },
+  {
+    "id": "8fd0c74e-90c5-4b13-b3b6-8a74fd0f7ce3",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "How many zeros are in one hundred?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct_answer": "2",
+    "explanation": "The number 100 has two zeros."
+  },
+  {
+    "id": "7a0c308d-2c31-4dc2-8ab8-dc461a9dfd39",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What do humans breathe out?",
+    "options": [
+      "Carbon Dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "correct_answer": "Carbon Dioxide",
+    "explanation": "Humans exhale carbon dioxide."
+  },
+  {
+    "id": "1de0d1a8-e378-4fee-bbaf-05a28ba850b6",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the capital of Brazil?",
+    "options": [
+      "Brasilia",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correct_answer": "Brasilia",
+    "explanation": "Brasilia became the capital in 1960."
+  },
+  {
+    "id": "10d826d5-73c0-4c66-a2aa-7937ea691f87",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the capital of France?",
+    "options": [
+      "Paris",
+      "Berlin",
+      "Rome",
+      "Madrid"
+    ],
+    "correct_answer": "Paris",
+    "explanation": "Paris is the capital of France."
+  },
+  {
+    "id": "fc3eda72-0a39-43b3-a540-3d9524a2b4ca",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What is the capital of Japan?",
+    "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+    ],
+    "correct_answer": "Tokyo",
+    "explanation": "Tokyo is the capital and largest city of Japan."
+  },
+  {
+    "id": "1bcbda06-05d3-4b88-b4d6-cd7d8b0d7d23",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Cu"
+    ],
+    "correct_answer": "Au",
+    "explanation": "Au comes from the Latin word Aurum."
+  },
+  {
+    "id": "6caf9e7f-7056-4df0-8a78-c7946d4b5c68",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the name of the longest known cave system on Earth?",
+    "options": [
+      "Mammoth Cave",
+      "Son Doong",
+      "Jewel Cave",
+      "Sistema Sac Actun"
+    ],
+    "correct_answer": "Mammoth Cave",
+    "explanation": "Over 400 miles mapped in Kentucky."
+  },
+  {
+    "id": "be747fc7-e1af-4b8a-b6c5-db0b68f3c47b",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the capital of Egypt?",
+    "options": [
+      "Cairo",
+      "Alexandria",
+      "Giza",
+      "Luxor"
+    ],
+    "correct_answer": "Cairo",
+    "explanation": "Cairo is the largest city in the Arab world."
+  },
+  {
+    "id": "4ef166fa-4544-4409-9037-7135db72c95c",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What gives plants their green color?",
+    "options": [
+      "Chlorophyll",
+      "Water",
+      "Sunlight",
+      "Soil"
+    ],
+    "correct_answer": "Chlorophyll",
+    "explanation": "Chlorophyll makes plants appear green."
+  },
+  {
+    "id": "a7540f52-698c-48e4-8297-ee46385d7d36",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What is the speed of light?",
+    "options": [
+      "300,000 km/s",
+      "200,000 km/s",
+      "400,000 km/s",
+      "500,000 km/s"
+    ],
+    "correct_answer": "300,000 km/s",
+    "explanation": "Light travels at 300,000 kilometers per second."
+  },
+  {
+    "id": "1e73df95-c241-409d-91c3-f60ffe21adb6",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the fastest bird in the world?",
+    "options": [
+      "Peregrine Falcon",
+      "Eagle",
+      "Hawk",
+      "Swift"
+    ],
+    "correct_answer": "Peregrine Falcon",
+    "explanation": "Can dive at speeds over 240 mph."
+  },
+  {
+    "id": "d7bec84a-d5da-492a-a8e1-391e31ba7a6e",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Who painted 'The Last Supper'?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Botticelli"
+    ],
+    "correct_answer": "Leonardo da Vinci",
+    "explanation": "Completed around 1498."
+  },
+  {
+    "id": "611e0e86-8f52-4511-b35d-f67542f2683a",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What color is a stop light when it's time to stop?",
+    "options": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "correct_answer": "Red",
+    "explanation": "Red means stop in traffic signals."
+  },
+  {
+    "id": "e8d92feb-7470-414e-b2cb-024c0aa1f552",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "Who discovered nuclear fission?",
+    "options": [
+      "Otto Hahn",
+      "Marie Curie",
+      "Enrico Fermi",
+      "Ernest Rutherford"
+    ],
+    "correct_answer": "Otto Hahn",
+    "explanation": "Discovered in 1938."
+  },
+  {
+    "id": "159cce8e-5284-4f9a-ae2d-d254e945dbc1",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "Who proved that the Earth revolves around the Sun?",
+    "options": [
+      "Copernicus",
+      "Galileo",
+      "Kepler",
+      "Newton"
+    ],
+    "correct_answer": "Copernicus",
+    "explanation": "Published his theory in 1543."
+  },
+  {
+    "id": "52b34aeb-5763-4153-b404-d494952af15f",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What is the opposite of hot?",
+    "options": [
+      "Cold",
+      "Warm",
+      "Cool",
+      "Mild"
+    ],
+    "correct_answer": "Cold",
+    "explanation": "Cold is the opposite of hot on the temperature scale."
+  },
+  {
+    "id": "9759c3f4-087b-44f3-89f9-83f8d8a1fb7d",
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the hardest natural substance?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Steel"
+    ],
+    "correct_answer": "Diamond",
+    "explanation": "Diamond is the hardest natural material."
+  },
+  {
+    "id": "d0b43090-10e4-48ca-9ac2-7157e611e744",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "Which direction does the Sun rise?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "correct_answer": "East",
+    "explanation": "The Sun rises in the east and sets in the west."
+  },
+  {
+    "id": "da3b1358-90ec-42a3-a421-a73f5bb137f4",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Who discovered nuclear fission?",
+    "options": [
+      "Otto Hahn",
+      "Marie Curie",
+      "Enrico Fermi",
+      "Ernest Rutherford"
+    ],
+    "correct_answer": "Otto Hahn",
+    "explanation": "Discovered in 1938."
+  },
+  {
+    "id": "7b5eff43-dd00-46dd-83f4-a3a3494d9542",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the largest known bacterium?",
+    "options": [
+      "Thiomargarita magnifica",
+      "E. coli",
+      "B. subtilis",
+      "C. crescentus"
+    ],
+    "correct_answer": "Thiomargarita magnifica",
+    "explanation": "Visible to naked eye."
+  },
+  {
+    "id": "fa54d067-c834-4f48-bc70-a76a0423e715",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What is the largest mammal in the world?",
+    "options": [
+      "Blue Whale",
+      "Elephant",
+      "Giraffe",
+      "Hippopotamus"
+    ],
+    "correct_answer": "Blue Whale",
+    "explanation": "The Blue Whale is the largest animal known to have ever existed."
+  },
+  {
+    "id": "703cfdf8-2076-4937-902a-0ae9b921d80c",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "Which planet is Earth's nearest neighbor?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus is the closest planet to Earth."
+  },
+  {
+    "id": "8f4f6658-7fd5-41c2-92c4-7660ddf4ffb9",
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "Which planet is Earth's nearest neighbor?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus is the closest planet to Earth."
+  },
+  {
+    "id": "6b7d6a9d-4372-4bf5-bf70-9e9e63d8c2b7",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "How many primary colors are there?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_answer": "3",
+    "explanation": "There are three primary colors."
+  },
+  {
+    "id": "2887628d-816e-4e14-9ba4-62cae26a1519",
+    "category": "Pop Culture",
+    "difficulty": "medium",
+    "text": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Cu"
+    ],
+    "correct_answer": "Au",
+    "explanation": "Au comes from the Latin word Aurum."
+  },
+  {
+    "id": "b8b1361c-a7a0-43e6-b737-0724f355e4f0",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What is the shape of a stop sign?",
+    "options": [
+      "Octagon",
+      "Square",
+      "Circle",
+      "Triangle"
+    ],
+    "correct_answer": "Octagon",
+    "explanation": "Stop signs have 8 sides."
+  },
+  {
+    "id": "ed97686f-3b3e-4613-9bb3-fbda3d7d0a2f",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which particle was the last to be discovered in the Standard Model?",
+    "options": [
+      "Higgs Boson",
+      "Top Quark",
+      "Tau Neutrino",
+      "Z Boson"
+    ],
+    "correct_answer": "Higgs Boson",
+    "explanation": "Discovered in 2012 at CERN."
+  },
+  {
+    "id": "9f7c47e7-a6ee-467d-9a88-1bd0aa001802",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What do fish use to breathe?",
+    "options": [
+      "Gills",
+      "Lungs",
+      "Nose",
+      "Mouth"
+    ],
+    "correct_answer": "Gills",
+    "explanation": "Fish breathe using gills."
+  },
+  {
+    "id": "8a151772-25ff-465a-95f4-3e4b40384859",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "Which particle carries the strong nuclear force?",
+    "options": [
+      "Gluon",
+      "Photon",
+      "W Boson",
+      "Z Boson"
+    ],
+    "correct_answer": "Gluon",
+    "explanation": "Binds quarks together."
+  },
+  {
+    "id": "1e107c27-f73a-4c44-8854-2bf1540c9a2a",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "Which particle carries the strong nuclear force?",
+    "options": [
+      "Gluon",
+      "Photon",
+      "W Boson",
+      "Z Boson"
+    ],
+    "correct_answer": "Gluon",
+    "explanation": "Binds quarks together."
+  },
+  {
+    "id": "891844ee-78c7-4dbd-956b-321a1acea63f",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the most abundant protein in the human body?",
+    "options": [
+      "Collagen",
+      "Keratin",
+      "Hemoglobin",
+      "Myosin"
+    ],
+    "correct_answer": "Collagen",
+    "explanation": "Makes up 30% of body protein."
+  },
+  {
+    "id": "f2984698-4619-47ba-b149-bf272d0c4bd2",
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What is the largest known prime number?",
+    "options": [
+      "M82589933",
+      "M77232917",
+      "M74207281",
+      "M57885161"
+    ],
+    "correct_answer": "M82589933",
+    "explanation": "Discovered December 21, 2018."
+  },
+  {
+    "id": "83fca7a8-6792-427f-aa81-8841366a2429",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What color is a banana's peel before it's ripe?",
+    "options": [
+      "Green",
+      "Yellow",
+      "Brown",
+      "Red"
+    ],
+    "correct_answer": "Green",
+    "explanation": "Unripe bananas have green peels."
+  },
+  {
+    "id": "290bee4a-9052-48bd-8942-68ad13ea1d91",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "Who was the first person to walk on the moon?",
+    "options": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "John Glenn"
+    ],
+    "correct_answer": "Neil Armstrong",
+    "explanation": "This happened on July 20, 1969."
+  },
+  {
+    "id": "a816bed5-f12d-471f-a90e-197b9eb6bf91",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "Which season is the coldest?",
+    "options": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "correct_answer": "Winter",
+    "explanation": "Winter is typically the coldest season."
+  },
+  {
+    "id": "4c4d233c-1876-42a6-bbd0-5629b253e04c",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What are baby cats called?",
+    "options": [
+      "Kittens",
+      "Puppies",
+      "Cubs",
+      "Chicks"
+    ],
+    "correct_answer": "Kittens",
+    "explanation": "Baby cats are called kittens."
+  },
+  {
+    "id": "f6b7237e-1060-4de5-a2dc-86673bdad37f",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "Which fruit is associated with keeping the doctor away?",
+    "options": [
+      "Apple",
+      "Orange",
+      "Banana",
+      "Pear"
+    ],
+    "correct_answer": "Apple",
+    "explanation": "The saying goes 'an apple a day keeps the doctor away'."
+  },
+  {
+    "id": "ccbf71db-aab0-4381-92b9-b8dc85d64fde",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the capital of Canada?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "correct_answer": "Ottawa",
+    "explanation": "Ottawa is the capital of Canada."
+  },
+  {
+    "id": "95957291-60d7-45dc-9999-6009003c288f",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What is the main ingredient in bread?",
+    "options": [
+      "Flour",
+      "Sugar",
+      "Salt",
+      "Butter"
+    ],
+    "correct_answer": "Flour",
+    "explanation": "Flour is the main ingredient in bread."
+  },
+  {
+    "id": "72aada2e-f76a-4d29-9c2e-3c2d5934c9f9",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the most common blood type?",
+    "options": [
+      "O+",
+      "A+",
+      "B+",
+      "AB+"
+    ],
+    "correct_answer": "O+",
+    "explanation": "About 38% of people have O+ blood."
+  },
+  {
+    "id": "ec3f1c8d-973f-4037-b4d3-f10d3d4e0326",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "Who was the first person to walk on the moon?",
+    "options": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "John Glenn"
+    ],
+    "correct_answer": "Neil Armstrong",
+    "explanation": "This happened on July 20, 1969."
+  },
+  {
+    "id": "69431e32-b337-42b2-be98-e42e36ab045f",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "Which planet is known as the Blue Planet?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Neptune"
+    ],
+    "correct_answer": "Earth",
+    "explanation": "Earth appears blue from space due to its oceans."
+  },
+  {
+    "id": "b21cc661-fe3b-4df3-b5a9-2548ece65767",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What is the main ingredient in chocolate?",
+    "options": [
+      "Cocoa",
+      "Sugar",
+      "Milk",
+      "Vanilla"
+    ],
+    "correct_answer": "Cocoa",
+    "explanation": "Chocolate is made primarily from cocoa beans."
+  },
+  {
+    "id": "3f0019bf-2ae6-4da7-973e-d6a43a9e69f3",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What is the fastest-spinning known pulsar?",
+    "options": [
+      "PSR J1748-2446ad",
+      "Crab Pulsar",
+      "Vela Pulsar",
+      "PSR B1257+12"
+    ],
+    "correct_answer": "PSR J1748-2446ad",
+    "explanation": "Spins 716 times per second."
+  },
+  {
+    "id": "0f26825f-9852-44dd-88a8-152ee34581ca",
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the main component of the Sun?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Oxygen",
+      "Carbon"
+    ],
+    "correct_answer": "Hydrogen",
+    "explanation": "The Sun is composed mostly of hydrogen."
+  },
+  {
+    "id": "4a63a98e-dff8-4fda-9244-96ab8ce4b8c7",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "Which month comes after December?",
+    "options": [
+      "January",
+      "February",
+      "March",
+      "April"
+    ],
+    "correct_answer": "January",
+    "explanation": "January is the first month of the year."
+  },
+  {
+    "id": "64cecd33-4d98-4236-bfa6-95cdd5ef6a4f",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "What percentage of the universe is dark matter?",
+    "options": [
+      "27%",
+      "15%",
+      "35%",
+      "42%"
+    ],
+    "correct_answer": "27%",
+    "explanation": "Dark matter makes up 27% of the universe."
+  },
+  {
+    "id": "802c9d22-06dd-4df7-9861-a0384d3f1d5c",
+    "category": "Literature",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "1d7b157a-ead0-44bc-8084-2b574997d112",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "What is the fastest-spinning known pulsar?",
+    "options": [
+      "PSR J1748-2446ad",
+      "Crab Pulsar",
+      "Vela Pulsar",
+      "PSR B1257+12"
+    ],
+    "correct_answer": "PSR J1748-2446ad",
+    "explanation": "Spins 716 times per second."
+  },
+  {
+    "id": "82d6c981-c779-4f45-9b7f-34304a8de356",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What do plants need to grow?",
+    "options": [
+      "Water",
+      "Chocolate",
+      "Salt",
+      "Sugar"
+    ],
+    "correct_answer": "Water",
+    "explanation": "Plants need water for photosynthesis and growth."
+  },
+  {
+    "id": "a58343f4-9738-4c9e-a818-91af2e76f53a",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Who painted the ceiling of the Sistine Chapel?",
+    "options": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Botticelli"
+    ],
+    "correct_answer": "Michelangelo",
+    "explanation": "He painted it between 1508 and 1512."
+  },
+  {
+    "id": "c0ddbad1-784d-49e4-854b-e2a375723190",
+    "category": "Pop Culture",
+    "difficulty": "hard",
+    "text": "Who first described quantum entanglement?",
+    "options": [
+      "Einstein",
+      "Bohr",
+      "Schrödinger",
+      "Heisenberg"
+    ],
+    "correct_answer": "Einstein",
+    "explanation": "EPR paradox paper in 1935."
+  },
+  {
+    "id": "866a7666-c491-4fd1-bcff-5b3c2c48b5c8",
+    "category": "Logic & Reasoning",
+    "difficulty": "hard",
+    "text": "What language has the most native speakers?",
+    "options": [
+      "English",
+      "Mandarin",
+      "Spanish",
+      "Hindi"
+    ],
+    "correct_answer": "Mandarin",
+    "explanation": "Mandarin Chinese has the most native speakers."
+  },
+  {
+    "id": "c70ef482-53af-4cf1-b2d2-786ee8fad7eb",
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which is the hottest planet in our solar system?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus has the hottest surface temperature due to its thick atmosphere."
+  },
+  {
+    "id": "b9291894-b751-4439-bc27-b7d720b3eeb0",
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is the rarest naturally occurring element on Earth?",
+    "options": [
+      "Astatine",
+      "Francium",
+      "Plutonium",
+      "Uranium"
+    ],
+    "correct_answer": "Astatine",
+    "explanation": "Only 28.3 grams exist in Earth's crust."
+  },
+  {
+    "id": "44fea0f2-1693-4dc1-b9c5-3f85c8721bd3",
+    "category": "History",
+    "difficulty": "medium",
+    "text": "Who painted 'The Starry Night'?",
+    "options": [
+      "Van Gogh",
+      "Monet",
+      "Picasso",
+      "Da Vinci"
+    ],
+    "correct_answer": "Van Gogh",
+    "explanation": "Van Gogh painted it in 1889."
+  },
+  {
+    "id": "0521d39d-1f80-4fe5-8ca9-e48321f3cc60",
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Who proved that the Earth revolves around the Sun?",
+    "options": [
+      "Copernicus",
+      "Galileo",
+      "Kepler",
+      "Newton"
+    ],
+    "correct_answer": "Copernicus",
+    "explanation": "Published his theory in 1543."
+  },
+  {
+    "id": "67f009f8-33c2-4cca-b8a7-ec943b249ca4",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is a baby dog called?",
+    "options": [
+      "Puppy",
+      "Kitten",
+      "Cub",
+      "Calf"
+    ],
+    "correct_answer": "Puppy",
+    "explanation": "A baby dog is called a puppy."
+  },
+  {
+    "id": "65c4f2df-9e73-442c-b194-23e0e5e1cd89",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "What color do you get when you mix red and blue?",
+    "options": [
+      "Purple",
+      "Green",
+      "Orange",
+      "Brown"
+    ],
+    "correct_answer": "Purple",
+    "explanation": "Red and blue make purple."
+  },
+  {
+    "id": "91b948e8-aa73-46e9-b1fd-35788a8bf706",
+    "category": "Logic & Reasoning",
+    "difficulty": "medium",
+    "text": "What is the capital of Egypt?",
+    "options": [
+      "Cairo",
+      "Alexandria",
+      "Giza",
+      "Luxor"
+    ],
+    "correct_answer": "Cairo",
+    "explanation": "Cairo is the largest city in the Arab world."
+  },
+  {
+    "id": "c7982972-9e10-4231-995f-12284c4be0dc",
+    "category": "World Affairs",
+    "difficulty": "hard",
+    "text": "What is the largest known molecule?",
+    "options": [
+      "Chromosome 1",
+      "PG5",
+      "Titin",
+      "DNA"
+    ],
+    "correct_answer": "Chromosome 1",
+    "explanation": "Contains 249 million base pairs."
+  },
+  {
+    "id": "8443ed21-3267-4229-931c-750ef74b211d",
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "Who wrote 'War and Peace'?",
+    "options": [
+      "Leo Tolstoy",
+      "Fyodor Dostoevsky",
+      "Anton Chekhov",
+      "Ivan Turgenev"
+    ],
+    "correct_answer": "Leo Tolstoy",
+    "explanation": "Published between 1865 and 1869."
+  },
+  {
+    "id": "a282e576-3b14-4051-863e-25ec2f65b9ec",
+    "category": "Logic & Reasoning",
+    "difficulty": "easy",
+    "text": "Which is the hottest planet in our solar system?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correct_answer": "Venus",
+    "explanation": "Venus has the hottest surface temperature due to its thick atmosphere."
+  },
+  {
+    "id": "56b0f076-0209-43c3-afeb-7ea64a6c7a1a",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the smallest known virus?",
+    "options": [
+      "Porcine Circovirus",
+      "Bacteriophage",
+      "Poliovirus",
+      "Rhinovirus"
+    ],
+    "correct_answer": "Porcine Circovirus",
+    "explanation": "Only 17 nanometers."
+  },
+  {
+    "id": "36415b22-be19-4c44-a0c6-dc811180829c",
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Who discovered nuclear fission?",
+    "options": [
+      "Otto Hahn",
+      "Marie Curie",
+      "Enrico Fermi",
+      "Ernest Rutherford"
+    ],
+    "correct_answer": "Otto Hahn",
+    "explanation": "Discovered in 1938."
+  },
+  {
+    "id": "21782159-9c57-4070-be9c-4064f73e437b",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "Which season comes after winter?",
+    "options": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Autumn"
+    ],
+    "correct_answer": "Spring",
+    "explanation": "Spring follows winter in the seasonal cycle."
+  },
+  {
+    "id": "54518a28-a522-4c2c-8ee3-247298d924bc",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What kind of animal is a dolphin?",
+    "options": [
+      "Mammal",
+      "Fish",
+      "Reptile",
+      "Amphibian"
+    ],
+    "correct_answer": "Mammal",
+    "explanation": "Dolphins are marine mammals."
+  },
+  {
+    "id": "220fc4ba-b31b-4833-b30b-194316b2382c",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What is a baby dog called?",
+    "options": [
+      "Puppy",
+      "Kitten",
+      "Cub",
+      "Calf"
+    ],
+    "correct_answer": "Puppy",
+    "explanation": "A baby dog is called a puppy."
+  },
+  {
+    "id": "ae6544a6-e620-4833-bbdc-95b58352bf75",
+    "category": "Literature",
+    "difficulty": "easy",
+    "text": "What is the capital of China?",
+    "options": [
+      "Beijing",
+      "Shanghai",
+      "Hong Kong",
+      "Tokyo"
+    ],
+    "correct_answer": "Beijing",
+    "explanation": "Beijing is the capital of China."
+  },
+  {
+    "id": "67c9aaad-e9b0-4838-ab11-fe4af8888788",
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the largest type of penguin?",
+    "options": [
+      "Emperor",
+      "King",
+      "Gentoo",
+      "Adelie"
+    ],
+    "correct_answer": "Emperor",
+    "explanation": "Can grow up to 4 feet tall."
+  },
+  {
+    "id": "82aca5a5-bb53-41ad-ac58-41acd879daed",
+    "category": "Nature",
+    "difficulty": "medium",
+    "text": "Who composed the Fifth Symphony?",
+    "options": [
+      "Beethoven",
+      "Mozart",
+      "Bach",
+      "Tchaikovsky"
+    ],
+    "correct_answer": "Beethoven",
+    "explanation": "Beethoven composed it between 1804 and 1808."
+  },
+  {
+    "id": "60c3ae56-b2e2-4375-ac3d-d7dbf37fdc54",
+    "category": "Literature",
+    "difficulty": "hard",
+    "text": "What is the most precisely measured physical constant?",
+    "options": [
+      "Rydberg Constant",
+      "Fine Structure",
+      "Planck's Constant",
+      "Speed of Light"
+    ],
+    "correct_answer": "Rydberg Constant",
+    "explanation": "Known to 12 decimal places."
+  },
+  {
+    "id": "cdabc89b-c498-475c-aeb7-c7dec63bcf66",
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the largest organ in the human body?",
+    "options": [
+      "Skin",
+      "Heart",
+      "Liver",
+      "Brain"
+    ],
+    "correct_answer": "Skin",
+    "explanation": "The skin is the largest organ by surface area."
+  },
+  {
+    "id": "72a095de-d59f-4c91-b590-bc2542e1be6a",
+    "category": "Pop Culture",
+    "difficulty": "easy",
+    "text": "What do humans breathe out?",
+    "options": [
+      "Carbon Dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "correct_answer": "Carbon Dioxide",
+    "explanation": "Humans exhale carbon dioxide."
+  },
+  {
+    "id": "5350ed56-5433-4d0f-bc34-904f7b0d6850",
+    "category": "Nature",
+    "difficulty": "hard",
+    "text": "What is the most abundant isotope in the universe?",
+    "options": [
+      "Hydrogen-1",
+      "Helium-4",
+      "Carbon-12",
+      "Oxygen-16"
+    ],
+    "correct_answer": "Hydrogen-1",
+    "explanation": "Makes up 75% of visible matter."
+  },
+  {
+    "id": "5e20e642-5b91-4754-a227-cc3c653884c5",
+    "category": "World Affairs",
+    "difficulty": "easy",
+    "text": "What color is a stop light when it's time to stop?",
+    "options": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "correct_answer": "Red",
+    "explanation": "Red means stop in traffic signals."
+  },
+  {
+    "id": "dbe26322-10a7-476e-a04f-02ac7aecac7c",
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "How many legs does a spider have?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct_answer": "8",
+    "explanation": "Spiders are arachnids with 8 legs."
+  },
+  {
+    "id": "8faf2c6a-07bc-4668-a1ce-38efb0680647",
+    "category": "World Affairs",
+    "difficulty": "medium",
+    "text": "What is the main component of the Sun?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Oxygen",
+      "Carbon"
+    ],
+    "correct_answer": "Hydrogen",
+    "explanation": "The Sun is composed mostly of hydrogen."
+  },
+  {
+    "id": "16dfe01d-25ad-4a0d-b59e-8553cfe66b13",
+    "category": "Nature",
+    "difficulty": "easy",
+    "text": "What do fish use to breathe?",
+    "options": [
+      "Gills",
+      "Lungs",
+      "Nose",
+      "Mouth"
+    ],
+    "correct_answer": "Gills",
+    "explanation": "Fish breathe using gills."
+  }
+]
