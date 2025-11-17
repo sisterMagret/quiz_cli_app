@@ -104,7 +104,7 @@ quiz_game/
 1. **Clone the repository:**
 
    ```bash
-   git clone <repository-url>
+   git clone origin git@github.com:sisterMagret/quiz_cli_app.gitm[]
    cd quiz_game
    ```
 
