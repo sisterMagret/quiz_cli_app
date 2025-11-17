@@ -44,7 +44,9 @@ class QuizEngine:
             try:
                 answer = self._get_player_answer(question)
                 correct = question.is_correct(answer)
-                player.record_answer(question.text, correct)
+                player.record_answer(
+                    question.text, correct, question.correct_answer, question.explanation
+                )
                 self._display_answer_feedback(question, correct)
             except InvalidInputError as e:
                 print(f"Error: {e}")
@@ -54,12 +56,19 @@ class QuizEngine:
         self.display_incorrect_answers(player)
 
     def display_incorrect_answers(self, player: Player) -> None:
-        """Show which questions the player missed."""
+        """Show which questions the player missed with correct answers."""
         incorrect = {q: ok for q, ok in player.answers.items() if not ok}
         if incorrect:
             print("\nIncorrect answers:")
-            for q in incorrect.keys():
-                print(f" - {q}")
+            for question_text in incorrect.keys():
+                correct_answer, explanation = player.question_details.get(
+                    question_text, ("Unknown", "")
+                )
+                print(f" - {question_text}")
+                print(f"   Correct answer: {correct_answer}")
+                if explanation:
+                    print(f"   Explanation: {explanation}")
+                print()  # Empty line for better readability
         else:
             print("\nPerfect score! 🎉")
 

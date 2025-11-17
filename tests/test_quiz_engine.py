@@ -303,10 +303,11 @@ def test_display_incorrect_answers_none_wrong(mock_print, quiz_engine):
 def test_display_incorrect_answers_some_wrong(mock_print, quiz_engine):
     """Test displaying incorrect answers with mixed results."""
     player = Player("Mixed")
-    # Record mix of correct and incorrect answers
-    answers = [(q.text, i % 2 == 0) for i, q in enumerate(quiz_engine.questions[:3])]
-    for q, correct in answers:
-        player.record_answer(q, correct)
+    # Record mix of correct and incorrect answers with question details
+    questions = quiz_engine.questions[:3]
+    answers = [(q.text, i % 2 == 0) for i, q in enumerate(questions)]
+    for (q_text, correct), question in zip(answers, questions, strict=True):
+        player.record_answer(q_text, correct, question.correct_answer, question.explanation)
 
     quiz_engine.display_incorrect_answers(player)
     print_calls = [str(call) for call in mock_print.call_args_list]
@@ -314,6 +315,41 @@ def test_display_incorrect_answers_some_wrong(mock_print, quiz_engine):
     wrong_questions = [q for q, correct in answers if not correct]
     for q in wrong_questions:
         assert any(q in call for call in print_calls)
+
+    # Check that correct answers are shown for incorrect questions
+    for (_q_text, correct), question in zip(answers, questions, strict=True):
+        if not correct:
+            assert any(question.correct_answer in call for call in print_calls)
+
+
+@patch("builtins.print")
+def test_display_incorrect_answers_with_explanations(mock_print, quiz_engine):
+    """Test displaying incorrect answers shows correct answers and explanations."""
+    player = Player("TestPlayer")
+
+    # Use specific questions with explanations
+    question1 = quiz_engine.questions[0]
+    question2 = quiz_engine.questions[1] if len(quiz_engine.questions) > 1 else question1
+
+    # Record one correct and one incorrect answer
+    player.record_answer(question1.text, True, question1.correct_answer, question1.explanation)
+    player.record_answer(question2.text, False, question2.correct_answer, question2.explanation)
+
+    quiz_engine.display_incorrect_answers(player)
+    print_calls = [str(call) for call in mock_print.call_args_list]
+
+    # Should show "Incorrect answers:" header
+    assert any("Incorrect answers:" in call for call in print_calls)
+
+    # Should show the incorrect question text
+    assert any(question2.text in call for call in print_calls)
+
+    # Should show the correct answer
+    assert any(f"Correct answer: {question2.correct_answer}" in call for call in print_calls)
+
+    # Should show explanation if present
+    if question2.explanation:
+        assert any(f"Explanation: {question2.explanation}" in call for call in print_calls)
 
 
 @patch("builtins.input")
